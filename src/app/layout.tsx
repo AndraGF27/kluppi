@@ -30,8 +30,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="body">
-        {/* Analytics & marketing (Google Analytics, Google Tag Manager,
-            theMarketer, Vercel Web Analytics, Vercel Speed Insights) are NOT
+        {/* Analytics (Google Analytics, Google Tag Manager,
+            Vercel Web Analytics, Vercel Speed Insights) are NOT
             loaded here. They are injected by <CookieBanner> only after the
             visitor clicks "Accept", so none of them runs and no analytics cookie
             is set before consent. Vercel's two tools set no cookie, but the

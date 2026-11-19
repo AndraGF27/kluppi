@@ -7,7 +7,6 @@ import HowItWorks from "../HowItWorks";
 import SplitBanner from "../SplitBanner";
 import BenefitsCards from "../BenefitsCards";
 import SavingsSimulator from "../SavingsSimulator";
-import { trackViewHomepage } from "../themarketer-events";
 
 const socials = [
   { href: "https://www.facebook.com/joinkluppi", label: "Facebook" },
@@ -76,11 +75,6 @@ export default function HomePreview() {
   // mount, so the first client render matches the server: no href → no hydration
   // mismatch.)
   const [contactHref, setContactHref] = useState<string>();
-  // theMarketer: fire the __sm__view_homepage event once on landing.
-  useEffect(() => {
-    trackViewHomepage();
-  }, []);
-
   useEffect(() => {
     setContactHref(`mailto:${["hello", "kluppi.com"].join("@")}`);
   }, []);

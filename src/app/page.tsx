@@ -17,7 +17,6 @@ import BenefitsCards from "./BenefitsCards";
 import AdvCarousel from "./AdvCarousel";
 import HomePlans from "./HomePlans";
 import HomeFooter from "./HomeFooter";
-import { trackViewHomepage } from "./themarketer-events";
 import "./home.css";
 
 // The kluppi.com home page — the post-launch page (Andra's design, 2026-10-06;
@@ -134,11 +133,6 @@ export default function Home() {
   // mount, so the first client render matches the server: no href → no hydration
   // mismatch.)
   const [contactHref, setContactHref] = useState<string>();
-  // theMarketer: fire the __sm__view_homepage event once on landing.
-  useEffect(() => {
-    trackViewHomepage();
-  }, []);
-
   useEffect(() => {
     setContactHref(`mailto:${["hello", "kluppi.com"].join("@")}`);
   }, []);

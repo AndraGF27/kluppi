@@ -5,7 +5,6 @@ import { ChevronDown, Tickets, LockKeyhole, Heart } from "lucide-react";
 import HowItWorks from "../HowItWorks";
 import SplitBanner from "../SplitBanner";
 import BenefitsCards from "../BenefitsCards";
-import { trackSetEmail, trackViewHomepage } from "../themarketer-events";
 
 const socials = [
   { href: "https://www.facebook.com/joinkluppi", label: "Facebook" },
@@ -83,11 +82,6 @@ export default function Home() {
   // mismatch.)
   const [contactHref, setContactHref] = useState<string>();
   const [partnersHref, setPartnersHref] = useState<string>();
-  // theMarketer: fire the __sm__view_homepage event once on landing.
-  useEffect(() => {
-    trackViewHomepage();
-  }, []);
-
   useEffect(() => {
     setContactHref(`mailto:${["hello", "kluppi.com"].join("@")}`);
     setPartnersHref(`mailto:${["partners", "kluppi.com"].join("@")}`);
@@ -215,8 +209,6 @@ export default function Home() {
     setStatus("loading");
     setMessage("");
     try {
-      // Capture the contact in theMarketer regardless of opt-in confirmation.
-      trackSetEmail({ email, firstname: firstName });
       // Subscribe via theMarketer (sends the double opt-in confirmation email).
       const response = await fetch("/api/add-subscriber", {
         method: "POST",

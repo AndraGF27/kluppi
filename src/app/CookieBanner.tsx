@@ -7,7 +7,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import styles from "./cookie.module.css";
 
 // Persists the visitor's choice so the banner shows only once, and gates all
-// non-essential tracking. The scripts below (GA4, GTM, theMarketer, Vercel Web
+// non-essential tracking. The scripts below (GA4, GTM, Vercel Web
 // Analytics and Speed Insights — the last two since 2026-09-30) are injected
 // ONLY when this is "accepted" — nothing analytics-related loads before that, so
 // no GA/GTM request fires and no analytics cookie is set until the user opts in.
@@ -17,10 +17,9 @@ type Consent = "accepted" | "denied" | null;
 
 const GA_ID = "G-LNKD7TBG3N";
 const GTM_ID = "GTM-5673VBFG";
-const THEMARKETER_KEY = "ZZRAFU8W";
 
 // Analytics + marketing scripts. Mounted only after explicit consent, so the
-// browser makes no request to Google or theMarketer (and sets no cookie) until
+// browser makes no request to Google or Vercel (and sets no cookie) until
 // the visitor clicks "Accept". next/script injects these once this subtree
 // renders, i.e. on Accept or on a later visit where consent is already stored.
 function ConsentedScripts() {
@@ -38,20 +37,6 @@ function ConsentedScripts() {
           j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
           })(window,document,'script','dataLayer','${GTM_ID}');
-        `}
-      </Script>
-
-      {/* theMarketer on-site tracking (sets __sm__c) */}
-      <Script id="themarketer" strategy="afterInteractive">
-        {`
-          (function(){
-              mktr_key = "${THEMARKETER_KEY}";
-              var mktr = document.createElement("script");
-              mktr.async = true;
-              mktr.src = "https://t.themarketer.com/t/j/" + mktr_key;
-              var s = document.getElementsByTagName("script")[0];
-              s.parentNode.insertBefore(mktr,s);
-          })();
         `}
       </Script>
 
