@@ -36,7 +36,7 @@ f. analizarea traficului și a modului în care este utilizat site-ul;
 
 g. măsurarea eficienței site-ului și îmbunătățirea experienței utilizatorilor.
 
-Statisticile limitate privind solicitarea paginilor Ofertelor și parcursul de abonare sunt descrise la secțiunea 4.3 din Politica de confidențialitate. Ele sunt derivate din solicitări primite de server pentru furnizarea Serviciului, fără cereri suplimentare din browser exclusiv pentru măsurare. Separat, măsurarea opțională a utilizării aplicației și diagnosticul tehnic opțional din browser sunt descrise la secțiunea 4.2. Absența unui cookie nou nu înlătură condițiile de consimțământ aplicabile.
+Statisticile limitate privind solicitarea paginilor Ofertelor și parcursul de abonare, descrise la secțiunea 4.3 din Politica de confidențialitate, sunt oprite la lansare. La activare, acestea se bazează pe solicitările primite de server pentru furnizarea Serviciului, fără cereri suplimentare din browser exclusiv pentru măsurare.
 
 # 3. Ce tipuri principale de cookies există?
 
@@ -74,7 +74,7 @@ La accesarea site-ului, sunteți informat(ă) printr-un banner privind utilizare
 
 Dacă refuzați cookies și tehnologiile care nu sunt strict necesare, veți putea accesa în continuare site-ul și aplicația Kluppi, însă anumite funcții de analiză, măsurare sau îmbunătățire a experienței pot să nu fie disponibile sau să funcționeze limitat.
 
-Mecanismele strict necesare din aplicație, descrise la secțiunea 6.1, sunt distincte de cele două scopuri opționale: măsurarea utilizării aplicației și diagnosticul tehnic din browser. Puteți accepta sau refuza separat fiecare scop. Refuzul lasă funcțiile obișnuite ale Contului și alocarea Codurilor disponibile. Statisticile limitate din solicitările necesare Serviciului au temeiul distinct și procedura de opoziție descrise la secțiunea 4.3 din Politica de confidențialitate.
+Mecanismele necesare din aplicație sunt descrise la secțiunea 6.1. La lansare, măsurarea opțională a utilizării aplicației și diagnosticul tehnic opțional din browser sunt dezactivate.
 
 # 5. Au cookies legătură cu datele dumneavoastră personale?
 
@@ -88,9 +88,9 @@ Modul în care Kluppi prelucrează datele cu caracter personal este explicat în
 
 Site-ul kluppi.com și aplicația app.kluppi.com folosesc următoarele tehnologii, în funcție de interfață.
 
-Sentry transmite rapoarte de eroare, date de performanță și rapoarte privind stabilitatea sesiunilor, pentru diagnosticarea încetinirilor și defecțiunilor, inclusiv a celor care nu produc o eroare. Rapoartele sunt stocate în Germania. Aplicația filtrează conținutul rapoartelor, iar Sentry este configurat să nu stocheze adresele IP. În configurația utilizată, Sentry nu setează cookie-uri și nu scrie în localStorage sau sessionStorage; folosește identificatori temporari în memorie. Nu este activată înregistrarea video a sesiunii (Session Replay). Colectarea opțională din browser are loc numai după acordul pentru diagnosticul tehnic și autentificarea în cont; se oprește la deconectare sau retragerea acordului. Datele de diagnostic necesare de pe server sunt tratate separat, în limitele temeiurilor descrise în Politica de confidențialitate. Sentry nu este folosit pentru selectarea mesajelor comerciale. Datele și păstrarea sunt descrise în Politica de confidențialitate.
+La lansare, transmiterea rapoartelor Sentry din browser este dezactivată. Diagnosticul necesar de pe server este tratat separat, potrivit Politicii de confidențialitate.
 
-Cu acordul pentru măsurarea utilizării aplicației, jurnalul opțional înregistrează consultările Ofertelor, afișările ori dezvăluirile Codurilor și etapele de alegere a planului, plată, trecere la un plan superior ori inferior și anulare a reînnoirii, inclusiv repetarea acestor acțiuni. Cererea către server folosește sesiunea autentificată pentru stabilirea contului. Nu înregistrăm valorile secrete ale Codurilor sau datele introduse la plată. Activitatea administratorilor nu este inclusă în statisticile Membrilor. Retragerea opțiunii oprește înregistrările opționale și folosirea datelor în scopul retras. Folosirea pentru comunicări comerciale personalizate necesită și opțiunea corespunzătoare de marketing. Statisticile limitate din solicitările necesare Serviciului sunt distincte de acest jurnal opțional și pot fi oprite prin opoziție, potrivit secțiunii 4.3 din Politica de confidențialitate. Funcțiile de măsurare și diagnostic opțional, precum și statisticile limitate, pot rămâne oprite până la activarea lor; publicarea politicilor nu activează colectarea.
+Măsurarea opțională a utilizării aplicației este dezactivată la lansare. Dacă este activată ulterior, va necesita acordul pentru acest scop și autentificarea în cont, potrivit secțiunii 4.2 din Politica de confidențialitate.
 
 ## 6.1. Tehnologii strict necesare și funcționale
 
@@ -104,7 +104,7 @@ Stocare locală kluppi-cookie-consent | Reține alegerea Accept sau Refuz privin
 
 Resursele locale ale site-ului, precum imaginile și fonturile găzduite de Kluppi, sunt încărcate pentru afișarea paginii. În configurația furnizată, fonturile nu provin de la un furnizor extern de fonturi.
 
-În aplicația app.kluppi.com, mecanismele din tabel sunt folosite pentru autentificare, resetarea parolei solicitată de utilizator, revenirea la poziția anterioară în Setări și memorarea răspunsurilor la interfața de consimțământ. Memorarea ori folosirea mecanismelor necesare nu autorizează prin ea însăși colectarea opțională, care necesită acordul pentru scopul respectiv.
+În aplicația app.kluppi.com, mecanismele din tabel sunt folosite pentru autentificare, resetarea parolei și revenirea la poziția anterioară după salvarea unui formular în Setări.
 
 Tehnologie | Scop | Cine o folosește | Durată | Încadrare
 
@@ -114,15 +114,9 @@ Cookie Supabase sb-<id>-auth-token, uneori împărțit în.0 și.1 | Menține au
 
 Cookie Supabase sb-<id>-auth-token-code-verifier | Verificare de securitate pentru conectarea prin Google și linkurile prin e-mail | Kluppi, pe app.kluppi.com, prin Supabase | Șters la finalizarea conectării; dacă aceasta nu se finalizează, expiră în cel mult 400 de zile | Strict necesar
 
-Cookie kluppi_recovery | Menține sesiunea de resetare pe pagina pentru stabilirea parolei noi, după accesarea linkului de resetare | Kluppi, pe app.kluppi.com | Eliminat la salvarea parolei noi, la deconectare sau când nu mai există o sesiune; în orice caz, expiră în cel mult 30 de zile | Strict necesar pentru resetarea parolei solicitată de utilizator
+Cookie `kluppi_recovery` | Menține utilizatorul în fluxul de stabilire a parolei noi după accesarea linkului de resetare | Kluppi, pe app.kluppi.com | Cel mult 30 de zile, dacă nu este eliminat mai devreme | Strict necesar pentru resetarea parolei solicitată de utilizator
 
-Stocare de sesiune în browser, în pagina Setări | Reține numai pagina, poziția de derulare și momentul la care acestea au fost salvate, pentru a reveni în același loc când navigați între paginile din Setări; fără alte date personale | Kluppi | Până la închiderea filei browserului | Necesar pentru funcția de revenire solicitată
-
-Stocare locală — alegerile privind scopurile opționale ale aplicației | Reține alegerile pentru cele două scopuri opționale, pentru transferul lor în cont la autentificare | Kluppi, pe app.kluppi.com | Până la transferul reușit în cont, dar cel mult 90 de zile de la exprimarea alegerilor | Strict necesară pentru memorarea și respectarea alegerilor; nu necesită acord
-
-Stocare locală — marcajul de completare a bannerului | Reține doar faptul că bannerul a fost completat, pentru a evita reafişarea lui la vizitele fără autentificare; nu conține alegerile ori un identificator unic și nu autorizează colectarea opțională | Kluppi, pe app.kluppi.com | Cel mult 90 de zile de la completarea bannerului | Strict necesară pentru memorarea răspunsului la banner; nu necesită acord
-
-Alegerile pentru scopurile opționale sunt păstrate în cont după transfer. În caz de neconcordanță, valoarea de pe dispozitiv nu reactivează automat un acord retras în cont. Marcajul de completare nu dovedește consimțământul și nu permite colectarea; aceasta necesită o opțiune valabilă înregistrată pentru scopul respectiv. Durata de 90 de zile privește stocarea pe dispozitiv, nu un termen automat de expirare a tuturor acordurilor din cont.
+Stocare de sesiune în browser — `kluppi:setari-scroll` | Reține calea paginii, poziția de derulare și momentul salvării pentru a reveni în același loc după trimiterea unui formular din Setări | Kluppi, pe app.kluppi.com | Se șterge la citire sau la încheierea sesiunii filei. Poziția este folosită numai dacă are mai puțin de 30 de secunde de la salvare | Necesară pentru revenirea în formularul folosit
 
 Aplicația nu folosește Google Analytics, Vercel Web Analytics ori cookies de marketing. Nu vă solicităm acord pentru mecanismele strict necesare din tabel. Puteți șterge datele locale din setările browserului, dar acest lucru poate întrerupe conectarea sau funcțiile aferente.
 
@@ -154,7 +148,7 @@ Google Tag Manager este utilizat pentru administrarea instrumentelor de măsurar
 
 În aplicație, theMarketer transmite codurile de verificare prin SMS. Transmiterea SMS-urilor nu depinde de acceptarea instrumentelor opționale de analiză și nu reprezintă, prin ea însăși, analiză pe dispozitiv.
 
-Resend măsoară deschiderile și accesările linkurilor numai în e-mailurile comerciale, în condițiile consimțământului descris în Politica de confidențialitate. Mesajele operaționale, de securitate și de aprobare a Ofertelor nu sunt măsurate. Un pixel de deschidere ori un link de măsurare poate implica acces la informații de pe dispozitiv chiar fără un cookie al aplicației. Această măsurare este descrisă în Politica de confidențialitate.
+Resend transmite e-mailurile Kluppi. Urmărirea deschiderilor și a accesării linkurilor este dezactivată, inclusiv pentru e-mailurile comerciale. Informațiile despre trimitere și starea livrării sunt descrise în Politica de confidențialitate.
 
 ## 6.4. Cookies de marketing și remarketing
 
@@ -186,11 +180,11 @@ d. theMarketer, pentru codurile SMS de verificare;
 
 e. Supabase, pentru autentificarea în aplicație;
 
-f. Sentry, pentru rapoarte de eroare, date de performanță și rapoarte privind stabilitatea sesiunilor, în configurația și condițiile descrise la secțiunea 6;
+f. Sentry, pentru diagnosticul necesar de pe server, potrivit Politicii de confidențialitate;
 
 g. NETOPIA, pentru pagina sa de plată și propriile tehnologii utilizate acolo;
 
-h. Resend, pentru transmiterea e-mailurilor și măsurarea mesajelor comerciale în condițiile secțiunii 6.3.
+h. Resend, pentru transmiterea e-mailurilor, în condițiile secțiunii 6.3.
 
 Kluppi nu vinde datele colectate prin cookies. Informații despre destinatari și eventualele transferuri în afara Spațiului Economic European se găsesc în Politica de confidențialitate.
 
@@ -206,11 +200,11 @@ Dacă ștergeți cookies din browser, este posibil ca opțiunea exprimată anter
 
 Vă puteți schimba oricând alegerea, inclusiv retrage acordul, prin linkul „Setări cookies” din subsolul site-ului kluppi.com, care redeschide opțiunile. Retragerea oprește folosirea tehnologiilor opționale pentru care ați retras acordul și nu împiedică folosirea funcțiilor de bază.
 
-La prima accesare a app.kluppi.com, interfața de consimțământ oferă opțiunile „Accept toate”, „Refuz toate” și „Aleg separat” pentru măsurarea utilizării aplicației și diagnosticul tehnic opțional. Linkul „Detalii despre date și opțiuni” permite consultarea secțiunii 4.2 din Politica de confidențialitate înainte de alegere, fără autentificare. Un marcaj de completare valabil poate evita reafişarea bannerului la vizitele ulterioare fără autentificare. Nicio colectare opțională nu are loc cât timp persoana este deconectată.
+Pe app.kluppi.com, cele două scopuri opționale sunt dezactivate la lansare. Înainte de introducerea lor, vom actualiza această Politică și vom pune la dispoziție opțiuni separate pentru măsurarea utilizării aplicației și pentru diagnosticul tehnic din browser.
 
-Colectarea opțională începe numai după acord și autentificarea în cont, când Setări este disponibil. În Setări, la „Date și rapoarte”, cele două opțiuni pot fi modificate separat. Salvarea dezactivării retrage acordul pentru scopul respectiv și oprește colectarea și folosirea datelor în acel scop. Un acord ulterior permite începerea colectării din acel moment, fără completarea retroactivă a istoricului. Deconectarea oprește colectarea opțională. Mecanismele strict necesare din secțiunea 6.1 nu sunt condiționate de aceste acorduri.
+După activare, colectarea pentru fiecare scop opțional va începe numai după acordul pentru acel scop și autentificarea în cont. Opțiunile vor putea fi modificate separat din Setări. Retragerea acordului va opri colectarea pentru scopul respectiv, iar deconectarea va opri colectarea opțională din aplicație.
 
-Alegerea privind primirea e-mailurilor comerciale și măsurarea lor este distinctă, potrivit secțiunii 4.1 din Politica de confidențialitate. Refuzarea măsurării opționale nu oprește automat statisticile limitate din secțiunea 4.3; pentru acestea puteți formula opoziție la accounts@kluppi.com.
+Alegerea privind primirea e-mailurilor comerciale este descrisă la secțiunea 4.1 din Politica de confidențialitate. Puteți formula o opoziție privind statisticile limitate din secțiunea 4.3 la accounts@kluppi.com.
 
 # 10. Modificarea Politicii de cookies
 
