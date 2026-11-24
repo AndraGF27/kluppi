@@ -21,7 +21,7 @@ const terms = readFileSync(
 );
 
 // The partner palette and the header's "Descarcă PDF" button (opposite the
-// logo — Andra, 2026-11-27) are set here, on this page only.
+// logo — Andra, 2026-10-01) are set here, on this page only.
 export default function PartnerTermsArchive() {
   return (
     <SiteChrome
