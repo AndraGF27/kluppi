@@ -1681,3 +1681,6 @@ Files: `src/app/(app-legal)/layout.tsx` (new) + the four dated archives moved un
 ## 2026-11-25 — Privacy Policy 2026-11-27 page; footer link
 - Files: `src/app/(app-legal)/confidentialitate/2026-11-27/{page.tsx,policy.md}` (new; policy.md produced by `scripts/legal-from-lawyer.mjs`, which proved the visible text equals the lawyer's file), `src/app/HomeFooter.tsx` (link 2026-10-01 → 2026-11-27, Andra: "Yes, point it at 2026-11-27").
 - Why: the lawyer's final Privacy Policy. `tsc` clean, `npm run build` lists the new route. Not on main (waits for "ship it"). Not changed: the bare `/confidentialitate` page (26 June 2026 waitlist text) still linked from SiteChrome, waitlist and HomePreview.
+
+## 2026-11-25 — Decision: bare `/confidentialitate` links left as they are
+- Files: none changed. Andra: "Leave it until the post-launch site is ready." The links in `src/app/SiteChrome.tsx`, `src/app/waitlist/page.tsx` and `src/app/2/HomePreview.tsx` keep pointing at the 26 June 2026 waitlist policy until the post-launch site replaces them; revisit then.
