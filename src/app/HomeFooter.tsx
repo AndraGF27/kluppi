@@ -53,7 +53,7 @@ export default function HomeFooter() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Soluționarea Alternativă a Litigiilor (SAL) — ANPC"
-                className="kluppi-footer-badge"
+                className="kluppi-footer-badge kluppi-footer-badge-sal"
               >
                 <img src="/anpc-sal.png" alt="Soluționarea Alternativă a Litigiilor (SAL) — ANPC" width={202} height={50} loading="lazy" />
               </a>

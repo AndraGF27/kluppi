@@ -1692,3 +1692,7 @@ Files: `src/app/(app-legal)/layout.tsx` (new) + the four dated archives moved un
 ## 2026-11-25 — Footer badges 50 px tall (SAL pictogram 201 × 50, Netopia to match)
 - Files: `src/app/home.css` (`.kluppi-footer-badge img` height 40px → 50px), `src/app/HomeFooter.tsx` (the two `<img>` width/height hints: Netopia 279 × 50, SAL 202 × 50).
 - Why: Andra, "Yes, make the change ... increase the height of the Netopia logo, too, so they match (50 px)". ANPC's own online file is 201 × 50 (anpc.ro/sal, checked 2026-11-25). `public/anpc-sal.png` is unchanged: it is byte-identical (SHA-256 d37d7678...) to the `SAL.png` Andra gave, and the same file is in kluppi-app. `tsc` clean, `npm run build` clean, the compiled stylesheet holds `height:50px` for the rule. Not looked at in a browser (no previews unless asked). Not on main.
+
+## 2026-11-25 — SAL link area 250 × 50 with the artwork centered
+- Files: `src/app/HomeFooter.tsx` (class `kluppi-footer-badge-sal` on the SAL link), `src/app/home.css` (`.kluppi-footer-badge-sal` 250 × 50, content centered).
+- Why: the lawyer's reply of 2026-11-25 (Andra's paste) to the question put to her: "Keep the ANPC artwork you downloaded. If that's the 517 × 128 file, use it at 50 px tall." and "I'd preserve the proportions and center the artwork in a 250 × 50 px linked area. That's a practical compromise." Andra, "A, keep it as is" (the 517 × 128 file at 50 px). `tsc` and `npm run build` clean; the compiled stylesheet holds the rule. Not looked at in a browser. Not on main.

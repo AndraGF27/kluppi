@@ -87,6 +87,7 @@
 .kluppi-footer-badges{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem}
 .kluppi-footer-badge{display:inline-flex}
 .kluppi-footer-badge img{display:block;height:50px;width:auto}
+.kluppi-footer-badge-sal{width:250px;height:50px;align-items:center;justify-content:center}
 .kluppi-footer-meta{margin:0;font-family:var(--font-body);font-weight:300;font-size:.875rem;line-height:1.65;color:var(--text);text-wrap:pretty}
 .kluppi-footer-meta strong{font-weight:600}
 .kluppi-footer-meta .kluppi-footer-link{text-decoration:underline;text-underline-offset:2px}
