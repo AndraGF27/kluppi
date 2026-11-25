@@ -188,9 +188,13 @@ Păstrăm evidența alegerilor și a versiunilor informării pentru a respecta �
 
 Separat de măsurarea opțională descrisă la secțiunea 4.2, realizăm statistici limitate pe baza solicitărilor pe care serverul le primește pentru furnizarea Serviciului. Temeiul este interesul legitim al Kluppi de a înțelege interesul pentru Oferte și dificultățile întâmpinate în procesul de abonare, potrivit art. 6 alin. (1) lit. f GDPR. Aceste statistici pot fi activate după publicarea acestei politici și verificarea funcționării lor. Cât timp funcția este oprită, nu se creează înregistrări noi.
 
-**Solicitarea paginilor Ofertelor.** Pentru Ofertele eligibile pentru această analiză, înregistrăm referința Membrului, identificatorul Ofertei și luna calendaristică. Numărăm fiecare Membru o singură dată pentru aceeași Ofertă în aceeași lună, inclusiv atunci când pagina îi prezintă posibilitatea de a trece la Kluppi+. Nu includem paginile care afișează doar încetarea campaniei pentru Membrul respectiv. Evidențele asociate Membrilor sunt șterse în cel mult 24 de ore după încheierea lunii.
+a. Solicitarea paginilor Ofertelor.
 
-**Parcursul de abonare.** Pentru Membrii fără acces plătit, prima solicitare eligibilă a unei pagini de plan sau de plată deschide o perioadă de observare de 30 de zile, care nu se prelungește la revenire. Înregistrăm referința Membrului, identificatorul perioadei, începutul și expirarea acesteia și etapele constatate de server: solicitarea paginii de plan, solicitarea paginii de plată și inițierea unei plăți pentru abonament. Fiecare etapă este numărată cel mult o dată în aceeași perioadă.
+Pentru Ofertele eligibile pentru această analiză, înregistrăm referința Membrului, identificatorul Ofertei și luna calendaristică. Numărăm fiecare Membru o singură dată pentru aceeași Ofertă în aceeași lună, inclusiv atunci când pagina îi prezintă posibilitatea de a trece la Kluppi+. Nu includem paginile care afișează doar încetarea campaniei pentru Membrul respectiv. Evidențele asociate Membrilor sunt șterse în cel mult 24 de ore după încheierea lunii.
+
+b. Parcursul de abonare.
+
+Pentru Membrii fără acces plătit, prima solicitare eligibilă a unei pagini de plan sau de plată deschide o perioadă de observare de 30 de zile, care nu se prelungește la revenire. Înregistrăm referința Membrului, identificatorul perioadei, începutul și expirarea acesteia și etapele constatate de server: solicitarea paginii de plan, solicitarea paginii de plată și inițierea unei plăți pentru abonament. Fiecare etapă este numărată cel mult o dată în aceeași perioadă.
 
 Inițierea plății și rezultatul acesteia sunt stabilite din evidențele comenzilor și plăților existente. O plată este inclusă ca finalizată numai dacă aparține aceleiași perioade de observare și este confirmată ca îndeplinită la finalizarea statisticii. Evidențele statistice asociate Membrului sunt șterse în cel mult 24 de ore după expirarea perioadei de observare. Comenzile și plățile își păstrează termenele distincte din secțiunea 6, fără a fi folosite pentru reconstruirea ulterioară a parcursurilor statistice individuale expirate.
 

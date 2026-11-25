@@ -8,9 +8,9 @@ import styles from "./legal.module.css";
 // headings, paragraphs (trailing double-space = line break), `* `/`- ` lists,
 // pipe tables (with or without leading pipes: the launch edition writes each
 // row as its own paragraph, `a | b` with a `--- | ---` separator row), *italic*,
-// backslash escapes and &lt;/&gt;/&amp;. **Bold** markers are NOT rendered as
-// bold (Andra, 2026-11-25: "don't make any text bold except for the headings"):
-// the words stay, the emphasis goes. Headings are the only bold text.
+// backslash escapes and &lt;/&gt;/&amp;. **Bold** markers render as bold, as in the older archives (Andra, 2026-11-25: the formatting of
+// /confidentialitate/2026-10-01 is correct), unless the page passes `plainEmphasis`: the launch-edition Privacy and Cookie pages do ("don't make any
+// text bold except for the headings"): the words stay, the emphasis goes. Table headings are bold by the stylesheet either way.
 //
 // HTML comments are dropped: in the lawyer's files they are internal notes
 // marked "de eliminat înainte de publicare". A final version has none.
@@ -28,13 +28,13 @@ function decode(text: string): string {
 
 const INLINE = /(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|https:\/\/[^\s)]+[^\s).,;])/g;
 
-function renderInline(text: string): ReactNode[] {
+function renderInline(text: string, plain = false): ReactNode[] {
   return decode(text)
     .split(INLINE)
     .filter((part) => part !== "")
     .map((part, index) => {
       if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
-        return part.slice(2, -2);
+        return plain ? part.slice(2, -2) : <strong key={index}>{part.slice(2, -2)}</strong>;
       }
       if (part.startsWith("https://")) {
         return (
@@ -79,7 +79,7 @@ function readTable(blocks: string[], start: number): { header: string; rows: str
   return { header, rows, used: 2 + rows.length };
 }
 
-function renderTable(table: { header: string; rows: string[] }, index: number): ReactNode {
+function renderTable(table: { header: string; rows: string[] }, index: number, plain: boolean): ReactNode {
   const columns = tableCells(table.header).length;
   return (
     <div key={index} className={styles.tableWrap}>
@@ -87,7 +87,7 @@ function renderTable(table: { header: string; rows: string[] }, index: number): 
         <thead>
           <tr>
             {tableCells(table.header).map((cell, i) => (
-              <th key={i}>{renderInline(cell)}</th>
+              <th key={i}>{renderInline(cell, plain)}</th>
             ))}
           </tr>
         </thead>
@@ -95,7 +95,7 @@ function renderTable(table: { header: string; rows: string[] }, index: number): 
           {table.rows.map((row, r) => (
             <tr key={r}>
               {tableCells(row).map((cell, i) => (
-                <td key={i}>{renderInline(cell)}</td>
+                <td key={i}>{renderInline(cell, plain)}</td>
               ))}
             </tr>
           ))}
@@ -105,28 +105,28 @@ function renderTable(table: { header: string; rows: string[] }, index: number): 
   );
 }
 
-function renderBlocks(blocks: string[]): ReactNode[] {
+function renderBlocks(blocks: string[], plain: boolean): ReactNode[] {
   const out: ReactNode[] = [];
   for (let i = 0; i < blocks.length; ) {
     const table = readTable(blocks, i);
     if (table) {
-      out.push(renderTable(table, i));
+      out.push(renderTable(table, i, plain));
       i += table.used;
     } else {
-      out.push(renderBlock(blocks[i], i));
+      out.push(renderBlock(blocks[i], i, plain));
       i += 1;
     }
   }
   return out;
 }
 
-function renderBlock(block: string, index: number): ReactNode {
+function renderBlock(block: string, index: number, plain: boolean): ReactNode {
   const heading = /^(#{1,2}) (.+)$/.exec(block);
   if (heading) {
     return heading[1] === "#" ? (
-      <h2 key={index}>{renderInline(heading[2])}</h2>
+      <h2 key={index}>{renderInline(heading[2], plain)}</h2>
     ) : (
-      <h3 key={index}>{renderInline(heading[2])}</h3>
+      <h3 key={index}>{renderInline(heading[2], plain)}</h3>
     );
   }
 
@@ -140,7 +140,7 @@ function renderBlock(block: string, index: number): ReactNode {
           <thead>
             <tr>
               {tableCells(head).map((cell, i) => (
-                <th key={i}>{renderInline(cell)}</th>
+                <th key={i}>{renderInline(cell, plain)}</th>
               ))}
             </tr>
           </thead>
@@ -148,7 +148,7 @@ function renderBlock(block: string, index: number): ReactNode {
             {rows.map((row, r) => (
               <tr key={r}>
                 {tableCells(row).map((cell, i) => (
-                  <td key={i}>{renderInline(cell)}</td>
+                  <td key={i}>{renderInline(cell, plain)}</td>
                 ))}
               </tr>
             ))}
@@ -162,7 +162,7 @@ function renderBlock(block: string, index: number): ReactNode {
     return (
       <ul key={index}>
         {lines.map((line, i) => (
-          <li key={i}>{renderInline(line.slice(2))}</li>
+          <li key={i}>{renderInline(line.slice(2), plain)}</li>
         ))}
       </ul>
     );
@@ -170,7 +170,7 @@ function renderBlock(block: string, index: number): ReactNode {
 
   return (
     <p key={index} style={{ whiteSpace: "pre-line" }}>
-      {renderInline(block.replace(/ {2,}\n/g, "\n").replace(/ +$/, ""))}
+      {renderInline(block.replace(/ {2,}\n/g, "\n").replace(/ +$/, ""), plain)}
     </p>
   );
 }
@@ -183,18 +183,22 @@ function renderBlock(block: string, index: number): ReactNode {
 export default function LegalDocument({
   markdown,
   download,
+  plainEmphasis = false,
 }: {
   markdown: string;
+  /** Render **bold** markers as plain words (the launch-edition policies). Default: bold, as the older archives. */
+  plainEmphasis?: boolean;
   /** Optional "download a copy" link, shown under the date (e.g. a PDF). */
   download?: { href: string; label: string };
 }) {
+  const plain = plainEmphasis;
   const source = markdown.replace(/<!--[\s\S]*?-->/g, "").trim();
   const [title, updated, ...blocks] = source.split(/\n\s*\n/);
 
   return (
     <main className={styles.main}>
-      <h1 className={styles.h1}>{renderInline(title.replace(/^# /, ""))}</h1>
-      <p className={styles.updated}>{renderInline(updated)}</p>
+      <h1 className={styles.h1}>{renderInline(title.replace(/^# /, ""), plain)}</h1>
+      <p className={styles.updated}>{renderInline(updated, plain)}</p>
       {download && (
         <p className={styles.download}>
           <a href={download.href} download>
@@ -202,7 +206,7 @@ export default function LegalDocument({
           </a>
         </p>
       )}
-      <div className={styles.body}>{renderBlocks(blocks)}</div>
+      <div className={styles.body}>{renderBlocks(blocks, plain)}</div>
     </main>
   );
 }

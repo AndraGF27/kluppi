@@ -17,5 +17,5 @@ const policy = readFileSync(
 );
 
 export default function CookiePolicyArchive() {
-  return <LegalDocument markdown={policy} />;
+  return <LegalDocument markdown={policy} plainEmphasis />;
 }
