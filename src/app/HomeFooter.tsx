@@ -46,7 +46,7 @@ export default function HomeFooter() {
                 aria-label="Plăți securizate prin Netopia"
                 className="kluppi-footer-badge"
               >
-                <img src="/netopia-payments.svg" alt="Plăți securizate prin Netopia" width={223} height={40} loading="lazy" />
+                <img src="/netopia-payments.svg" alt="Plăți securizate prin Netopia" width={279} height={50} loading="lazy" />
               </a>
               <a
                 href="https://reclamatiisal.anpc.ro/"
@@ -55,7 +55,7 @@ export default function HomeFooter() {
                 aria-label="Soluționarea Alternativă a Litigiilor (SAL) — ANPC"
                 className="kluppi-footer-badge"
               >
-                <img src="/anpc-sal.png" alt="Soluționarea Alternativă a Litigiilor (SAL) — ANPC" width={162} height={40} loading="lazy" />
+                <img src="/anpc-sal.png" alt="Soluționarea Alternativă a Litigiilor (SAL) — ANPC" width={202} height={50} loading="lazy" />
               </a>
             </div>
             <p className="kluppi-footer-meta">
