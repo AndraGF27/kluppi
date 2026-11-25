@@ -1712,3 +1712,7 @@ Files: `src/app/(app-legal)/layout.tsx` (new) + the four dated archives moved un
 ## 2026-11-25 — Section 4.2 lead-ins on their own lines
 - Files: `src/app/(app-legal)/confidentialitate/2026-11-27/policy.md` (the two lead-ins "a. Măsurarea utilizării aplicației." and "b. Diagnosticul tehnic opțional." are now their own lines, each followed by its paragraph; no word changed).
 - Why: Andra, "Yes, they should be on their own lines" (answer to: the same style for the two lead-ins in 4.2?). A line break only; the lawyer's OK was given for the 4.3 letters, not asked for this line break (said to Andra). The converter proved the visible text equals the modified source (182 lines). `tsc` clean. Not on main.
+
+## 2026-11-25 — Section 4.2: "c. Cum exprimați și modificați alegerile." on its own line
+- Files: `src/app/(app-legal)/confidentialitate/2026-11-27/policy.md` (the lead-in becomes its own line with the letter "c." and is followed by its paragraph; no other word changed).
+- Why: Andra, "Ok, "c. Cum exprimați și modificați alegerile." should have its own line too." The letter "c." is hers; the lawyer's OK covered the 4.3 letters, not this one (said to Andra). The converter proved the visible text equals the modified source. `tsc` clean. Not on main.

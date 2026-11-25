@@ -180,7 +180,9 @@ b. Diagnosticul tehnic opțional.
 
 La lansare, transmiterea rapoartelor Sentry din browser este dezactivată. Dacă activăm ulterior această funcție, cu acordul pentru acest scop putem transmite către Sentry rapoarte de eroare, date de performanță și rapoarte privind stabilitatea sesiunilor, pentru identificarea și remedierea problemelor tehnice. Acestea pot include informații despre browser și dispozitiv, timpi de încărcare, operațiuni tehnice și identificatori temporari. Rapoartele privind stabilitatea sesiunilor nu sunt înregistrări video. Înainte de activare, vom informa utilizatorii despre datele transmise și perioada lor de păstrare sau criteriile care o determină. Diagnosticul necesar de pe server este distinct.
 
-**Cum exprimați și modificați alegerile.** Când interfața pentru aceste opțiuni este disponibilă, aceasta vă permite să acceptați toate scopurile opționale, să le refuzați sau să le alegeți separat. Colectarea opțională începe numai după acord și autentificarea în cont, când Setări este disponibil; rămâne oprită pe paginile accesate fără autentificare și se oprește la deconectare.
+c. Cum exprimați și modificați alegerile.
+
+Când interfața pentru aceste opțiuni este disponibilă, aceasta vă permite să acceptați toate scopurile opționale, să le refuzați sau să le alegeți separat. Colectarea opțională începe numai după acord și autentificarea în cont, când Setări este disponibil; rămâne oprită pe paginile accesate fără autentificare și se oprește la deconectare.
 
 După activarea interfeței, în Setări, la „Date și rapoarte”, puteți modifica separat fiecare opțiune. Salvarea dezactivării retrage acordul pentru scopul respectiv și oprește colectarea și folosirea datelor în acel scop. Un acord ulterior permite reluarea colectării din acel moment, fără completarea retroactivă a istoricului. Retragerea nu afectează legalitatea prelucrării anterioare.
 
