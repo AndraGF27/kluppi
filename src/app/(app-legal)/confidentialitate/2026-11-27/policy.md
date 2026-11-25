@@ -168,13 +168,17 @@ Preferințele alese sunt folosite pentru ordinea Ofertelor și alocarea automat�
 
 În aplicația Kluppi puteți alege separat dacă permiteți următoarele prelucrări, întemeiate pe consimțământ. Atunci când funcțiile sunt activate, colectarea are loc numai în condițiile de mai jos; simpla descriere în această Politică nu activează colectarea.
 
-**a. Măsurarea utilizării aplicației.** Înregistrăm consultările Ofertelor, afișările ori dezvăluirile Codurilor și etapele parcurse la alegerea unui plan, plată, trecerea la un plan superior sau inferior și anularea reînnoirii, inclusiv revenirile și rezultatele acestor acțiuni. Înregistrările pot cuprinde identificatorul contului, Oferta ori Codul vizat, planul, etapa, data, ora și rezultatul, fără valorile secrete ale Codurilor sau datele introduse în formularul de plată.
+a. Măsurarea utilizării aplicației.
+
+Înregistrăm consultările Ofertelor, afișările ori dezvăluirile Codurilor și etapele parcurse la alegerea unui plan, plată, trecerea la un plan superior sau inferior și anularea reînnoirii, inclusiv revenirile și rezultatele acestor acțiuni. Înregistrările pot cuprinde identificatorul contului, Oferta ori Codul vizat, planul, etapa, data, ora și rezultatul, fără valorile secrete ale Codurilor sau datele introduse în formularul de plată.
 
 Folosim aceste date pentru a înțelege utilizarea platformei, a identifica dificultăți și a îmbunătăți Serviciul, inclusiv prin statistici și rapoarte agregate către Parteneri, fără identificarea Membrilor. Dacă ați ales și comunicările comerciale personalizate, activitatea măsurată poate ajuta la selectarea unor mesaje relevante, inclusiv privind schimbarea planului sau continuarea Abonamentului. Accesarea unei etape poate indica un interes, dar nu reprezintă o comandă, o schimbare de plan sau o cerere de anulare.
 
 Acordul pentru măsurarea utilizării aplicației nu vă înscrie la comunicări comerciale. Alegerea de a primi aceste comunicări este descrisă la secțiunea 4.1.
 
-**b. Diagnosticul tehnic opțional.** La lansare, transmiterea rapoartelor Sentry din browser este dezactivată. Dacă activăm ulterior această funcție, cu acordul pentru acest scop putem transmite către Sentry rapoarte de eroare, date de performanță și rapoarte privind stabilitatea sesiunilor, pentru identificarea și remedierea problemelor tehnice. Acestea pot include informații despre browser și dispozitiv, timpi de încărcare, operațiuni tehnice și identificatori temporari. Rapoartele privind stabilitatea sesiunilor nu sunt înregistrări video. Înainte de activare, vom informa utilizatorii despre datele transmise și perioada lor de păstrare sau criteriile care o determină. Diagnosticul necesar de pe server este distinct.
+b. Diagnosticul tehnic opțional.
+
+La lansare, transmiterea rapoartelor Sentry din browser este dezactivată. Dacă activăm ulterior această funcție, cu acordul pentru acest scop putem transmite către Sentry rapoarte de eroare, date de performanță și rapoarte privind stabilitatea sesiunilor, pentru identificarea și remedierea problemelor tehnice. Acestea pot include informații despre browser și dispozitiv, timpi de încărcare, operațiuni tehnice și identificatori temporari. Rapoartele privind stabilitatea sesiunilor nu sunt înregistrări video. Înainte de activare, vom informa utilizatorii despre datele transmise și perioada lor de păstrare sau criteriile care o determină. Diagnosticul necesar de pe server este distinct.
 
 **Cum exprimați și modificați alegerile.** Când interfața pentru aceste opțiuni este disponibilă, aceasta vă permite să acceptați toate scopurile opționale, să le refuzați sau să le alegeți separat. Colectarea opțională începe numai după acord și autentificarea în cont, când Setări este disponibil; rămâne oprită pe paginile accesate fără autentificare și se oprește la deconectare.
 
