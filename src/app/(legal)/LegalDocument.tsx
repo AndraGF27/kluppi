@@ -6,7 +6,11 @@ import styles from "./legal.module.css";
 // so the published text is the approved text byte for byte — nothing is
 // retyped into JSX. Handles exactly the Markdown those files use: `#`/`##`
 // headings, paragraphs (trailing double-space = line break), `* `/`- ` lists,
-// pipe tables, **bold**, *italic*, backslash escapes and &lt;/&gt;/&amp;.
+// pipe tables (with or without leading pipes: the launch edition writes each
+// row as its own paragraph, `a | b` with a `--- | ---` separator row), *italic*,
+// backslash escapes and &lt;/&gt;/&amp;. **Bold** markers are NOT rendered as
+// bold (Andra, 2026-11-25: "don't make any text bold except for the headings"):
+// the words stay, the emphasis goes. Headings are the only bold text.
 //
 // HTML comments are dropped: in the lawyer's files they are internal notes
 // marked "de eliminat înainte de publicare". A final version has none.
@@ -30,7 +34,7 @@ function renderInline(text: string): ReactNode[] {
     .filter((part) => part !== "")
     .map((part, index) => {
       if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
-        return <strong key={index}>{part.slice(2, -2)}</strong>;
+        return part.slice(2, -2);
       }
       if (part.startsWith("https://")) {
         return (
@@ -53,6 +57,67 @@ function tableCells(line: string): string[] {
     .replace(/\|$/, "")
     .split("|")
     .map((cell) => cell.trim());
+}
+
+// Launch-edition tables: a header paragraph `a | b | c`, a separator paragraph `--- | --- | ---`, then one paragraph per row with the same number of
+// cells. Returns the table's blocks (header, rows) and how many source blocks it used, or null when `blocks[start]` does not begin a table.
+const SEPARATOR = /^:?-{3,}:?(\s*\|\s*:?-{3,}:?)+$/;
+
+function readTable(blocks: string[], start: number): { header: string; rows: string[]; used: number } | null {
+  const header = blocks[start];
+  const separator = blocks[start + 1];
+  if (!header || !separator || header.includes("\n") || separator.includes("\n")) return null;
+  if (!SEPARATOR.test(separator.trim()) || /^#{1,2} /.test(header)) return null;
+  const columns = tableCells(header).length;
+  if (columns < 2 || tableCells(separator).length !== columns) return null;
+  const rows: string[] = [];
+  for (let i = start + 2; i < blocks.length; i += 1) {
+    const row = blocks[i];
+    if (row.includes("\n") || /^#{1,2} /.test(row) || !row.includes("|") || tableCells(row).length !== columns) break;
+    rows.push(row);
+  }
+  return { header, rows, used: 2 + rows.length };
+}
+
+function renderTable(table: { header: string; rows: string[] }, index: number): ReactNode {
+  const columns = tableCells(table.header).length;
+  return (
+    <div key={index} className={styles.tableWrap}>
+      <table style={{ tableLayout: "fixed", minWidth: columns <= 2 ? "40rem" : columns === 3 ? "52rem" : "76rem" }}>
+        <thead>
+          <tr>
+            {tableCells(table.header).map((cell, i) => (
+              <th key={i}>{renderInline(cell)}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row, r) => (
+            <tr key={r}>
+              {tableCells(row).map((cell, i) => (
+                <td key={i}>{renderInline(cell)}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+function renderBlocks(blocks: string[]): ReactNode[] {
+  const out: ReactNode[] = [];
+  for (let i = 0; i < blocks.length; ) {
+    const table = readTable(blocks, i);
+    if (table) {
+      out.push(renderTable(table, i));
+      i += table.used;
+    } else {
+      out.push(renderBlock(blocks[i], i));
+      i += 1;
+    }
+  }
+  return out;
 }
 
 function renderBlock(block: string, index: number): ReactNode {
@@ -137,7 +202,7 @@ export default function LegalDocument({
           </a>
         </p>
       )}
-      <div className={styles.body}>{blocks.map(renderBlock)}</div>
+      <div className={styles.body}>{renderBlocks(blocks)}</div>
     </main>
   );
 }
