@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import styles from "../legal.module.css";
+import styles from "../../legal.module.css";
 
 export const metadata: Metadata = {
   title: "Politica de confidențialitate — Kluppi",

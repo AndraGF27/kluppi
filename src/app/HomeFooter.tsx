@@ -12,9 +12,9 @@ const socials = [
 ];
 
 const legalLinks = [
-  { href: "/termeni-si-conditii/2026-09-20", label: "Termeni și condiții" },
+  { href: "/termeni-si-conditii/2026-11-27", label: "Termeni și condiții" },
   { href: "/confidentialitate/2026-11-27", label: "Politica de confidențialitate" },
-  { href: "/politica-cookies/2026-09-30", label: "Politica de cookies" },
+  { href: "/politica-cookies/2026-11-27", label: "Politica de cookies" },
   { href: "https://anpc.ro/", label: "ANPC" },
 ];
 

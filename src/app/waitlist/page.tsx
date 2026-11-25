@@ -568,11 +568,11 @@ export default function Home() {
                       <span>
                         Sunt de acord să primesc e-mailuri despre serviciul Kluppi,
                         am citit{" "}
-                        <a href="/confidentialitate" target="_blank" rel="noopener noreferrer">
+                        <a href="/confidentialitate/2026-06-26" target="_blank" rel="noopener noreferrer">
                           Politica de confidențialitate
                         </a>{" "}
                         și accept{" "}
-                        <a href="/termeni-si-conditii" target="_blank" rel="noopener noreferrer">
+                        <a href="/termeni-si-conditii/2026-06-26" target="_blank" rel="noopener noreferrer">
                           Termenii și condițiile
                         </a>
                         .
@@ -622,9 +622,9 @@ export default function Home() {
             <div className="kluppi-footer-divider" />
             <div className="kluppi-footer-bottom">
               <div className="kluppi-footer-legal">
-                <a href="/termeni-si-conditii" target="_blank" rel="noopener noreferrer" className="kluppi-footer-link">Termeni și condiții</a>
-                <a href="/confidentialitate" target="_blank" rel="noopener noreferrer" className="kluppi-footer-link">Politica de confidențialitate</a>
-                <a href="/politica-cookies" target="_blank" rel="noopener noreferrer" className="kluppi-footer-link">Politica de cookies</a>
+                <a href="/termeni-si-conditii/2026-06-26" target="_blank" rel="noopener noreferrer" className="kluppi-footer-link">Termeni și condiții</a>
+                <a href="/confidentialitate/2026-06-26" target="_blank" rel="noopener noreferrer" className="kluppi-footer-link">Politica de confidențialitate</a>
+                <a href="/politica-cookies/2026-06-26" target="_blank" rel="noopener noreferrer" className="kluppi-footer-link">Politica de cookies</a>
               </div>
               <p className="kluppi-footer-copy">© Copyright {new Date().getFullYear()} · Toate drepturile rezervate</p>
             </div>

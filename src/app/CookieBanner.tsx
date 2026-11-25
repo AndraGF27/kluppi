@@ -106,7 +106,7 @@ export default function CookieBanner() {
               🍪 Folosim cookies și tehnologii similare pentru a analiza traficul
               și a-ți îmbunătăți experiența.{" "}
               <a
-                href="/politica-cookies"
+                href="/politica-cookies/2026-11-27"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.link}

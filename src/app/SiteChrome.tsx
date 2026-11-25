@@ -12,17 +12,12 @@ const socials = [
 
 // Legal links always open in a new tab (per spec).
 //
-// ⚠️ The Terms link points at the DATED ARCHIVE, not at `/termeni-si-conditii`
-// (Andra, 2026-09-22, "for now"). The un-dated page still serves the WAITLIST
-// terms of 26 June 2026 — no Kluppi+, no pricing, no referral chapter — so a
-// visitor following a general "Termeni și condiții" link was being handed the
-// wrong document. The 2026-09-20 archive is the membership contract, and it is
-// the same URL the app's compliance footer uses. Revert this to the bare path
-// once the un-dated page is replaced with the final membership terms.
+// All three point at the LAUNCH EDITION (2026-11-27), a dated permanent archive, like the app's own footer. The undated addresses redirect
+// to the same editions (next.config.ts); the waitlist's documents of 26 June 2026 are at /<name>/2026-06-26.
 const legalLinks = [
-  { href: "/termeni-si-conditii/2026-09-20", label: "Termeni și condiții" },
-  { href: "/confidentialitate", label: "Politica de confidențialitate" },
-  { href: "/politica-cookies", label: "Politica de cookies" },
+  { href: "/termeni-si-conditii/2026-11-27", label: "Termeni și condiții" },
+  { href: "/confidentialitate/2026-11-27", label: "Politica de confidențialitate" },
+  { href: "/politica-cookies/2026-11-27", label: "Politica de cookies" },
 ];
 
 export default function SiteChrome({
