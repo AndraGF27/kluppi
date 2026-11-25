@@ -1684,3 +1684,7 @@ Files: `src/app/(app-legal)/layout.tsx` (new) + the four dated archives moved un
 
 ## 2026-11-25 — Decision: bare `/confidentialitate` links left as they are
 - Files: none changed. Andra: "Leave it until the post-launch site is ready." The links in `src/app/SiteChrome.tsx`, `src/app/waitlist/page.tsx` and `src/app/2/HomePreview.tsx` keep pointing at the 26 June 2026 waitlist policy until the post-launch site replaces them; revisit then.
+
+## 2026-11-25 — Privacy Policy 2026-11-27: the lawyer's backup retention row added
+- Files: `src/app/(app-legal)/confidentialitate/2026-11-27/policy.md` (one row added after "Evidența tehnică de restaurare, dacă este utilizată"; the diff against the previous version is that row only).
+- Why: the lawyer's reply of 2026-11-25 ("Add a short retention row to section 6 before publication"; the row text pasted by Andra), seven days confirmed by Andra ("They confirmed 7 days"). Andra: the lawyer sent only the message, not a file: "Yes, add it there". The position (after the restore-record row) is mine, not the lawyer's. Made through `scripts/legal-from-lawyer.mjs` from a copy of the lawyer's file with the row inserted (178 visible lines equal). `tsc` clean. Not on main.

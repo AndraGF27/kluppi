@@ -280,6 +280,8 @@ Date Sentry: erori, jurnale și date de performanță de tip spans sau tranzacț
 
 Evidența tehnică de restaurare, dacă este utilizată | Înregistrările transmise către Upstash expiră la 8 zile de la operațiunea consemnată. Copiile transmise cu succes sunt șterse din baza de date la prima curățare periodică după împlinirea celor 8 zile. Înregistrările netransmise sunt păstrate numai cât este necesar pentru soluționarea erorii de transmitere și verificarea măsurii de restaurare, după care sunt șterse.
 
+Copii de siguranță ale bazei de date | Păstrăm copiile criptate, cu acces restricționat, timp de cel mult 7 zile de la creare, pentru recuperarea datelor în caz de incident. Datele șterse din baza activă pot rămâne în copiile anterioare până la expirarea acestora. La restaurare, aplicăm ștergerile, retragerile și restricțiile intervenite între timp înainte de a redeschide aplicația.
+
 Jurnalul acțiunilor administrative privind un Membru | E-mailul este eliminat din înregistrarea închiderii la 180 de zile; celelalte înregistrări sunt șterse odată cu contul, la 3 ani după închidere
 
 Înregistrarea minimă de audit pentru acțiuni administrative care nu privesc un Membru | 3 ani de la acțiune; fără extinderea acestui termen la orice jurnal tehnic
