@@ -83,11 +83,11 @@ function renderTable(table: { header: string; rows: string[] }, index: number, p
   const columns = tableCells(table.header).length;
   return (
     <div key={index} className={styles.tableWrap}>
-      <table style={{ tableLayout: "fixed", minWidth: columns <= 2 ? "40rem" : columns === 3 ? "52rem" : "76rem" }}>
+      <table style={{ tableLayout: "fixed", minWidth: columns <= 3 ? "100%" : "76rem" }}>
         <thead>
           <tr>
             {tableCells(table.header).map((cell, i) => (
-              <th key={i}>{renderInline(cell, plain)}</th>
+              <th key={i} style={{ whiteSpace: "normal" }}>{renderInline(cell, plain)}</th>
             ))}
           </tr>
         </thead>
