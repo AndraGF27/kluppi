@@ -284,7 +284,9 @@ Tichete de suport închise și cereri de export de date finalizate | 3 ani de la
 
 Datele profesionale ale reprezentanților și înregistrările aprobărilor Partenerilor, inclusiv copiile versiunilor acceptate și dovezile confirmării | Pe durata contractului cu Partenerul și 3 ani de la încetarea acestuia
 
-Coduri de verificare prin telefon, evidențe interne ale joburilor și alerte rezolvate | 180 de zile de la eveniment
+Coduri de verificare prin telefon și evidențe interne ale joburilor | 180 de zile de la eveniment
+
+Alerte rezolvate | 180 de zile de la rezolvare
 
 Date Sentry: erori, jurnale și date de performanță de tip spans sau tranzacții, în măsura în care sunt colectate | 30 de zile de la primirea datelor în cadrul planului Developer.
 
