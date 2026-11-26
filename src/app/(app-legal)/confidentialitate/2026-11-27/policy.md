@@ -300,13 +300,11 @@ Jurnalul acțiunilor administrative privind un Membru | E-mailul este eliminat d
 
 Dovada minimă a consimțământului pentru marketing ori pentru scopurile opționale din aplicație și a retragerii | Pe durata prelucrării bazate pe consimțământ și cel mult 3 ani după încetarea acesteia, în măsura necesară pentru dovadă și apărarea drepturilor, cu acces limitat.
 
-Evidența minimă pentru respectarea dezabonării | Cât timp este necesară pentru a preveni recontactarea comercială nedorită, cu verificarea periodică a necesității și gestionarea unei eventuale noi opțiuni valabile.
-
 Dacă restaurăm date dintr-o copie de siguranță, înainte de redeschiderea aplicației verificăm și aplicăm ștergerile, retragerile și restricțiile intervenite după copia folosită și eliminăm evidențele statistice care și-au depășit termenul. Putem folosi evidența tehnică de mai sus după verificarea configurării și funcționării acesteia. Dacă un acord ulterior nu poate fi demonstrat, colectarea opțională rămâne oprită până la exprimarea unui nou acord valabil.
 
 Nu există un termen unic GDPR pentru toate categoriile de date. Păstrarea este limitată la scopul concret, potrivit art. 5 alin. (1) lit. e GDPR. Datele necesare unei reclamații sau unui litigiu concret pot fi izolate într-un dosar cu acces restrâns până la soluționarea definitivă și expirarea termenului aplicabil acelui caz; excepția nu prelungește automat păstrarea tuturor datelor contului.
 
-Retragerea consimțământului oprește folosirea datelor pentru scopul respectiv. Dovada minimă a consimțământului și retragerii și evidența necesară respectării dezabonării sunt păstrate separat potrivit tabelului, inclusiv după închiderea contului. Aceste evidențe nu justifică păstrarea întregului profil sau continuarea marketingului.
+Retragerea consimțământului oprește prelucrarea pentru scopul bazat pe acel consimțământ. Dovada consimțământului și a retragerii se șterge potrivit tabelului. Starea curentă a opțiunii este folosită pentru a vă respecta alegerea.
 
 # 7. Consecințele refuzului de a ne furniza datele cu caracter personal
 
