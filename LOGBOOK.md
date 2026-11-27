@@ -1764,3 +1764,7 @@ Also shipped: the "De câte ori ai…" section (pain-points carousel, "Nu ți s-
 - Files: merge commit feea031 (no code change: every conflict kept the branch side; LOGBOOK.md kept both sides).
 - What: main had 12 commits Git could not match to the branch. Each conflicting side from main was an older state the branch had replaced (pre-launch dated links, 40 px badges, the theMarketer events removed in 942baf8, the renderer before the plainEmphasis rule, the old Romanian CLAUDE.md). Net diff of the merge against the branch: LOGBOOK.md only. main can now fast-forward. npm run build and tsc clean. Branch pushed (Andra: "Yes, push the website branch and bring the live site's commits into the branch").
 - Why: launch Friday order step 1 (kluppi-app PLAN.md RG-LR-EDITION-1127).
+
+## 2026-11-28 — kluppi.com/r/{code} live (production block removed)
+- Files: src/app/r/[code]/route.ts (the VERCEL_ENV=production notFound() block and its import removed).
+- What/why: Andra, 2026-11-28: "Can't we do point 3 tonight?" (LAUNCH_PLAN C1 step 2). Until the app password comes off a click lands on the password prompt instead of a 404. tsc and npm run build clean. On kluppi-rebrand; main needs her "ship it".

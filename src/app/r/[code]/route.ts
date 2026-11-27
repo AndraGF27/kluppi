@@ -1,4 +1,3 @@
-import { notFound } from "next/navigation";
 import { NextResponse } from "next/server";
 
 export const dynamic = "force-dynamic";
@@ -10,10 +9,8 @@ export async function GET(
   _request: Request,
   { params }: { params: Promise<{ code: string }> }
 ) {
-  if (process.env.VERCEL_ENV === "production") {
-    notFound();
-  }
-
+  // Live since 2026-11-28 (Andra: "Can't we do point 3 tonight?"): until the app password comes off,
+  // a click lands on the password prompt instead of a 404 (LAUNCH_PLAN C1, "Order matters").
   const { code } = await params;
 
   if (!REFERRAL_CODE_REGEX.test(code)) {
