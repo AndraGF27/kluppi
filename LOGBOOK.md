@@ -1635,6 +1635,25 @@ Files: `src/app/(app-legal)/layout.tsx` (new) + the four dated archives moved un
 
 ## 2026-10-05 — Repo moved out of iCloud: `~/Documents/Kluppi_repo` → `~/Developer/Kluppi_repo`
 - Copied with `rsync -a` (without `node_modules`, `.next*`), verified identical (`diff -rq` 0 differences, `git fsck` clean, same HEAD 7621c51), `npm ci`, `tsc` 0, build OK. `CLAUDE.md`: the path mention updated. The leftover `data/email-landing-page` folder held only `node_modules`, a `.next` build and two generated files, so only those two files came along. Old folder renamed `~/Documents/Kluppi_repo.OLD-moved-2026-10-05` for Andra to delete. Full account: kluppi-app LOGBOOK, same date.
+## 2026-09-30 — Dated privacy + cookie policy archives published (live)
+Files: `src/app/(legal)/LegalDocument.tsx`, `src/app/(legal)/confidentialitate/2026-09-30/{page.tsx,policy.md}`, `src/app/(legal)/politica-cookies/2026-09-30/{page.tsx,policy.md}` — copied from `kluppi-rebrand` (e546855).
+- Andra: "The final versions are in Downloads, publish them" (live approved: "Yes, ship to live"). New dated, noindex pages for the post-launch policies, linked from the Kluppi app footer. The waitlist's own /confidentialitate and /politica-cookies pages and every waitlist link are unchanged.
+
+## 2026-10-01 — Privacy archive replaced: /confidentialitate/2026-09-30 → /2026-10-01 (live)
+Files: `src/app/(legal)/confidentialitate/2026-10-01/{page.tsx,policy.md}` (yesterday's 2026-09-30 folder removed), `src/app/(legal)/LegalDocument.tsx` — from kluppi-rebrand c34429f. Andra: "please implement that one (you can delete yesterday's URL)". Waitlist pages and links unchanged.
+
+## 2026-10-01 — Partnership Terms archive live: /termeni-parteneri/2026-10-01 + PDF
+Files: `src/app/(legal)/termeni-parteneri/2026-10-01/*`, `public/legal/kluppi-termeni-parteneriat-2026-10-01.pdf`, `scripts/build-legal-pdf.mjs`, `src/app/(legal)/LegalDocument.tsx`, `src/app/(legal)/legal.module.css` — from kluppi-rebrand fcf10b5. For the app's partner offer-approval flow (Andra, 2026-10-01). Nothing else on the waitlist site changes.
+
+## 2026-10-01 — Waitlist footer Terms link back to the waitlist Terms (live)
+Files: `src/app/SiteChrome.tsx`, `src/app/page.tsx`.
+- Andra: "the current Waitlist website has the app T&Cs linked in the footer, which is wrong. Please fix this". Reverts the 2026-09-22 "for now" change (4138fc4): the legal-page footer (SiteChrome) and the homepage footer now link `/termeni-si-conditii` (waitlist terms, 26 iunie 2026) again, matching the privacy/cookie links beside them. The /2 post-launch homepage preview keeps the app archive link (right document for that design). kluppi-rebrand is untouched (at launch it links the app documents).
+
+## 2026-10-01 — Partnership Terms page in the partner palette (live)
+From kluppi-rebrand 140231a: `/termeni-parteneri/2026-10-01` now uses Arctic 50 + Electric (texts, download button, logo), only that page (`body:has(.theme-partner)`, `(partner-legal)` layout); PDF rebuilt with Electric headings (same text); `public/brand/kluppi-logo-electric.png` added for partner e-mails. Andra: "Only here, the background should be Arctic 50 … and Dare Devil should be Electric". The waitlist pages are unchanged.
+
+## 2026-10-01 — App legal pages on Lemon Sorbet 50; partner Terms PDF button in the header (live)
+From kluppi-rebrand 7621c51. The four dated archives of the APP's documents (`/confidentialitate/2026-10-01`, `/politica-cookies/2026-09-30`, `/termeni-si-conditii/2026-09-17` and `/2026-09-20`) moved to a `(app-legal)` route group with a Lemon Sorbet 50 ground (URLs unchanged); `/termeni-parteneri/2026-10-01` shows "Descarcă PDF" in the header, opposite the logo. Andra, 2026-10-01. The waitlist's own pages are unchanged.
 
 ## 2026-10-06 — Waitlist page moved from `/` to `/waitlist` (Andra)
 - **Files:** `src/app/page.tsx` → `src/app/waitlist/page.tsx` (moved; section imports now `../`); header logo on that page is no longer a link; its footer "Termeni și condiții" link points to the waitlist Terms `/termeni-si-conditii` again (the branch had the app archive there; `main` already had the waitlist link). `next.config.ts`: TEMPORARY redirect `/` → `/waitlist` (307, keeps the query string) until the new home page exists — delete it in the change that adds `src/app/page.tsx`. `src/app/despre/_components/about-content.tsx`: two buttons `/#contact` → `/waitlist#contact`. `CLAUDE.md`: the page's location.
@@ -1642,6 +1661,7 @@ Files: `src/app/(app-legal)/layout.tsx` (new) + the four dated archives moved un
 - **Checked:** tsc 0; build OK (`/waitlist` listed); on the built site `/?utm_source=x` → 307 `/waitlist?utm_source=x`, `/waitlist` 200, logo not a link, both Terms links `/termeni-si-conditii`.
 - **Not shipped:** on `kluppi-rebrand` only. ⚠️ `main` and `kluppi-rebrand` have DIVERGED (6 commits only on main, 25 only here), so going live is not a fast-forward — decide how with Andra when she says "ship it".
 - **Shipped to `main` 2026-10-06** on Andra's "ship the /waitlist": this one commit was cherry-picked onto `main` (9dcb2b5); the other preview-only commits stay here.
+- **Shipped to `main` 2026-10-06** on Andra's "ship the /waitlist": this one commit cherry-picked onto `main` (the other preview-only commits stay on `kluppi-rebrand`).
 
 ## 2026-10-06 — New home page from Andra's design ("Kluppi website redesign.zip", Home.html)
 - **Files (new):** `src/app/page.tsx` (assembled from `src/app/2/HomePreview.tsx`'s behaviour code + the design's content), `src/app/HomeSimulator.tsx` (yearly amounts per category, result card), `src/app/HomePlans.tsx` (Gratuit / Kluppi+ 220 lei an / Kluppi+ 22 lei lună), `src/app/HomeFooter.tsx` (Netopia + ANPC SAL badges, trader identification, the APP's dated legal links), `src/app/home.css`, `public/netopia-payments.svg`, `public/anpc-sal.png` (copied from kluppi-app).
@@ -1730,3 +1750,12 @@ Files: `src/app/(app-legal)/layout.tsx` (new) + the four dated archives moved un
 - Files: `src/app/(app-legal)/confidentialitate/2026-11-27/policy.md` (the row "Evidența minimă pentru respectarea dezabonării" removed; the paragraph below the table now reads "Retragerea consimțământului oprește prelucrarea pentru scopul bazat pe acel consimțământ. Dovada consimțământului și a retragerii se șterge potrivit tabelului. Starea curentă a opțiunii este folosită pentru a vă respecta alegerea.").
 - Why: the lawyer's reply of 2026-11-26, point 4 ("Remove both the separate row and the sentence promising that this record survives account closure until the record is operational") and the closing sentences of her proposed paragraph; Andra, 2026-11-26: "3. Yes". The proof row itself is NOT changed: she asked to apply her new row only once the cleanup matches it.
 - Verified: `npm run build` exit 0; grep of the page source for "dezabonării" finds nothing. Branch `kluppi-rebrand`, not pushed.
+- **Shipped to `main` 2026-10-06** on Andra's "ship it" (she confirmed the description, the FAQ answer and the plan perks against the Terms): the home page commits cherry-picked onto `main`; the other preview-only commits stay on `kluppi-rebrand`.
+
+## 2026-10-19 — Shipped to production: home page from Andra's 2026-10-19 design
+Copied from `kluppi-rebrand` (e12d6f3, d12cbfe, 8b76978 — the branches have diverged, so the four code files were copied rather than fast-forwarded; `main` held the exact starting point, c361401 = 04ee81f): `src/app/page.tsx`, `src/app/HomePlans.tsx`, `src/app/AdvCarousel.tsx`, `src/app/adv-carousel.css`. "Verifică Kluppi" banner, savings receipts carousel (autoplay 5 s, `rcpt-` class names — ad blockers hide `.adv-bar`), new section order, no alternating backgrounds, 18.33, „de neratat”. Footer untouched (`HomeFooter.tsx` md5 e4d6a5797e55b4f1097b62387eb2c674). Andra: "Splendid, let's ship to prod as well".
+Also shipped: the "De câte ori ai…" section (pain-points carousel, "Nu ți s-a întâmplat doar ție.", "Noi ne-am săturat de toate astea." and its button) removed from the waitlist page too (Andra, 2026-10-19: "And remove the "De câte ori ai…" section from the waitlist, too"). `src/app/waitlist/page.tsx`. Build passes.
+
+## 2026-10-22 — one number format: commas for thousands, dots for bani (Andra) — shipped to main
+**Andra:** "I want everything, like in terms of punctuation, to be the same everywhere" (app, SuperAdmin, website, e-mails); "Use commas to separate thousands and dots to separate subunits" — as Oblio prints (1,234.50 lei). Ship: "Yes" (2026-10-22).
+**Files:** `src/app/SavingsSimulator.tsx`, `src/app/HomeSimulator.tsx` (formatter ro-RO → en-US: 1.200 → 1,200), `src/app/AdvCarousel.tsx` ("1,200 lei" ×2), `src/app/despre/_components/about-content.tsx` ("Fără 21.99"). Cherry-picked from kluppi-rebrand 70cff44; legal pages not touched; `npm run build` exit 0.
