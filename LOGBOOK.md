@@ -1759,3 +1759,8 @@ Also shipped: the "De câte ori ai…" section (pain-points carousel, "Nu ți s-
 ## 2026-10-22 — one number format: commas for thousands, dots for bani (Andra) — shipped to main
 **Andra:** "I want everything, like in terms of punctuation, to be the same everywhere" (app, SuperAdmin, website, e-mails); "Use commas to separate thousands and dots to separate subunits" — as Oblio prints (1,234.50 lei). Ship: "Yes" (2026-10-22).
 **Files:** `src/app/SavingsSimulator.tsx`, `src/app/HomeSimulator.tsx` (formatter ro-RO → en-US: 1.200 → 1,200), `src/app/AdvCarousel.tsx` ("1,200 lei" ×2), `src/app/despre/_components/about-content.tsx` ("Fără 21.99"). Cherry-picked from kluppi-rebrand 70cff44; legal pages not touched; `npm run build` exit 0.
+
+## 2026-11-27 — Merged main into kluppi-rebrand before the launch-edition ship
+- Files: merge commit feea031 (no code change: every conflict kept the branch side; LOGBOOK.md kept both sides).
+- What: main had 12 commits Git could not match to the branch. Each conflicting side from main was an older state the branch had replaced (pre-launch dated links, 40 px badges, the theMarketer events removed in 942baf8, the renderer before the plainEmphasis rule, the old Romanian CLAUDE.md). Net diff of the merge against the branch: LOGBOOK.md only. main can now fast-forward. npm run build and tsc clean. Branch pushed (Andra: "Yes, push the website branch and bring the live site's commits into the branch").
+- Why: launch Friday order step 1 (kluppi-app PLAN.md RG-LR-EDITION-1127).
