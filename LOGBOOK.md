@@ -1768,3 +1768,10 @@ Also shipped: the "De câte ori ai…" section (pain-points carousel, "Nu ți s-
 ## 2026-11-28 — kluppi.com/r/{code} live (production block removed)
 - Files: src/app/r/[code]/route.ts (the VERCEL_ENV=production notFound() block and its import removed).
 - What/why: Andra, 2026-11-28: "Can't we do point 3 tonight?" (LAUNCH_PLAN C1 step 2). Until the app password comes off a click lands on the password prompt instead of a 404. tsc and npm run build clean. On kluppi-rebrand; main needs her "ship it".
+
+## 2026-11-28 — Partner Terms 2026-11-29: the lawyer's profile clauses (branch kluppi-rebrand)
+- Files: src/app/(partner-legal)/termeni-parteneri/2026-11-29/terms.md (new), src/app/(partner-legal)/termeni-parteneri/2026-11-29/page.tsx (new), public/legal/kluppi-termeni-parteneriat-2026-11-29.pdf (new).
+- What: a new dated version: the 2026-11-27 text with the lawyer's 2026-11-28 clauses applied word for word (art. 4.5 sentence added at the end; 4.8, 8.2, 8.4, 14.4 replaced) and the date line "29 noiembrie 2026". 2026-11-27 untouched. PDF: `node scripts/build-legal-pdf.mjs <terms.md> <pdf> "#3939ff"` (same Electric accent as 2026-11-27, checked in the PDF's colour operators). sha256 of terms.md 55413f73…0a0b.
+- Why: brand profile edits without re-approving offers (the app's RG-PARTNER-INFO / RG-PARTNER-TERMS-1129). Andra: "Ok, start on A now, why wait?".
+- Not on main: waits for her "ship it"; it must be live BEFORE the app's push.
+- 2026-11-29 follow-up: art. 18.2 changed word for word per the lawyer's second reply ("Înlocuiți „descrierilor și materialelor furnizate de Partener” cu „descrierilor și materialelor de profil sau de campanie furnizate ori aprobate de Partener”"); PDF rebuilt; sha256 of terms.md now 1c51c8d9e95c6c78ac4fbd8fbd5a6b9577839b0995f2f149113fca0fc62004b6. The version date (28 or 29 November) is still Andra's to confirm: the lawyer's waiver text names 28 noiembrie 2026.
