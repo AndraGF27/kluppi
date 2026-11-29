@@ -6,7 +6,7 @@ Data ultimei actualizări: 27 noiembrie 2026
 
 ## Art. 1. Operatorul Kluppi
 
-1.1. Platforma și serviciul Kluppi sunt operate de DRMX KALEIDOSCOPE LUX DIGITAL S.R.L., societate înființată și funcționând potrivit legii române, cu sediul social în Târgoviște, str. Col. Ion Nicolin, nr. 2A, bl. 61B, sc. A, et. 2, ap. 10, înregistrată la Oficiul Registrului Comerțului sub nr. J2020000816159, având cod unic de înregistrare 42919124, denumită în continuare „Kluppi”, „noi” sau „Operatorul”.
+1.1. Platforma și serviciul Kluppi sunt operate de DRMX KALEIDOSCOPE LUX DIGITAL S.R.L., societate înființată și funcționând potrivit legii române, cu sediul social în Târgoviște, str. Col. Ion Nicolin, nr. 2A, bl. 61B, sc. A, et. 2, ap. 10, înregistrată la Oficiul Registrului Comerțului sub nr. J2020000816159, având cod unic de înregistrare 42919124, denumită în continuare "Kluppi", "noi" sau "Operatorul".
 
 1.2. Kluppi poate fi contactată folosind următoarele date:
 
@@ -14,7 +14,7 @@ Data ultimei actualizări: 27 noiembrie 2026
 * adresă de e-mail pentru conturi, abonamente și reclamații: accounts@kluppi.com;
 * număr de telefon: +40 731 394 895.
 
-1.3. Prezenții Termeni și condiții, denumiți în continuare „Termenii”, reglementează:
+1.3. Prezenții Termeni și condiții, denumiți în continuare "Termenii", reglementează:
 
 a. crearea și utilizarea unui Cont Kluppi;
 
@@ -92,47 +92,47 @@ e. utilizării în numele unei societăți, organizații sau al unui alt profesi
 
 În cuprinsul Termenilor, cuvintele și expresiile de mai jos au următorul înțeles:
 
-4.1. „Abonament” înseamnă contractul recurent prin care un Membru Plătitor primește acces la Planul cu Plată ales, în schimbul achitării prețului aplicabil.
+4.1. "Abonament" înseamnă contractul recurent prin care un Membru Plătitor primește acces la Planul cu Plată ales, în schimbul achitării prețului aplicabil.
 
-4.2. „Cod” înseamnă un cod de reducere, voucher, link de acces, mecanism de activare sau orice alt identificator utilizat pentru acordarea unei Oferte.
+4.2. "Cod" înseamnă un cod de reducere, voucher, link de acces, mecanism de activare sau orice alt identificator utilizat pentru acordarea unei Oferte.
 
-4.3. „Cont” înseamnă contul personal creat de o persoană fizică pentru accesarea Platformei și utilizarea serviciului Kluppi.
+4.3. "Cont" înseamnă contul personal creat de o persoană fizică pentru accesarea Platformei și utilizarea serviciului Kluppi.
 
-4.4. „Ciclu de Campanie” înseamnă perioada stabilită de Kluppi și Partener pentru publicarea și disponibilitatea unei Oferte. Durata unui Ciclu de Campanie poate varia de la o Ofertă la alta și va fi indicată pe Platformă.
+4.4. "Ciclu de Campanie" înseamnă perioada stabilită de Kluppi și Partener pentru publicarea și disponibilitatea unei Oferte. Durata unui Ciclu de Campanie poate varia de la o Ofertă la alta și va fi indicată pe Platformă.
 
-4.5. „Condițiile Ofertei” înseamnă informațiile și limitările aplicabile unei anumite Oferte, astfel cum sunt comunicate de Partener și afișate pe Platformă.
+4.5. "Condițiile Ofertei" înseamnă informațiile și limitările aplicabile unei anumite Oferte, astfel cum sunt comunicate de Partener și afișate pe Platformă.
 
-4.6. „Membru” înseamnă persoana fizică eligibilă care deține un Cont Kluppi valabil, indiferent de planul utilizat.
+4.6. "Membru" înseamnă persoana fizică eligibilă care deține un Cont Kluppi valabil, indiferent de planul utilizat.
 
-4.7. „Membru Gratuit” înseamnă Membrul care utilizează Planul Gratuit și beneficiază de alocarea lunară de Coduri prevăzută la art. 12.
+4.7. "Membru Gratuit" înseamnă Membrul care utilizează Planul Gratuit și beneficiază de alocarea lunară de Coduri prevăzută la art. 12.
 
-4.8. „Membru Plătitor” înseamnă Membrul care deține un Abonament valabil și activ.
+4.8. "Membru Plătitor" înseamnă Membrul care deține un Abonament valabil și activ.
 
-4.9. „Ofertă” înseamnă beneficiul comercial pus la dispoziția Membrilor de către un Partener, precum o reducere procentuală, o reducere în valoare fixă, un voucher, transport gratuit, un cadou, acces anticipat sau un alt avantaj.
+4.9. "Ofertă" înseamnă beneficiul comercial pus la dispoziția Membrilor de către un Partener, precum o reducere procentuală, o reducere în valoare fixă, un voucher, transport gratuit, un cadou, acces anticipat sau un alt avantaj.
 
-4.10. „Partener” înseamnă comerciantul care pune la dispoziția Membrilor o Ofertă și cu care Membrul încheie direct contractul privind cumpărarea produselor sau serviciilor.
+4.10. "Partener" înseamnă comerciantul care pune la dispoziția Membrilor o Ofertă și cu care Membrul încheie direct contractul privind cumpărarea produselor sau serviciilor.
 
-4.11. „Plan Gratuit” înseamnă varianta serviciului Kluppi pentru care Membrul nu achită o taxă de abonament și care oferă acces la beneficiile descrise în acești Termeni și pe Platformă.
+4.11. "Plan Gratuit" înseamnă varianta serviciului Kluppi pentru care Membrul nu achită o taxă de abonament și care oferă acces la beneficiile descrise în acești Termeni și pe Platformă.
 
-4.12. „Plan cu Plată” înseamnă varianta Serviciului Kluppi care, în schimbul unui preț recurent lunar sau anual, oferă Membrului acces la Codurile disponibile pentru Membrii Plătitori pe durata Abonamentului, în condițiile fiecărei Oferte. Planul cu Plată este disponibil sub denumirile comerciale Kluppi+ Lunar și Kluppi+ Anual.
+4.12. "Plan cu Plată" înseamnă varianta Serviciului Kluppi care, în schimbul unui preț recurent lunar sau anual, oferă Membrului acces la Codurile disponibile pentru Membrii Plătitori pe durata Abonamentului, în condițiile fiecărei Oferte. Planul cu Plată este disponibil sub denumirile comerciale Kluppi+ Lunar și Kluppi+ Anual.
 
-4.13. „Platforma Kluppi” sau „Platforma” înseamnă site-ul Kluppi, portalul destinat Membrilor, aplicațiile, sistemele de autentificare și celelalte interfețe operate sau utilizate de Kluppi pentru furnizarea serviciului.
+4.13. "Platforma Kluppi" sau "Platforma" înseamnă site-ul Kluppi, portalul destinat Membrilor, aplicațiile, sistemele de autentificare și celelalte interfețe operate sau utilizate de Kluppi pentru furnizarea serviciului.
 
-4.14. „Prețuri protejate” înseamnă prețul lunar și prețul anual capturate pentru Membru la prima activare a unui Abonament aferent unui Plan cu Plată, în cuantumul afișat și acceptat pentru Kluppi+ Lunar și Kluppi+ Anual la momentul respectivei activări. Prețurile protejate rămân aplicabile atât timp cât Abonamentul este neîntrerupt, în condițiile art. 37.
+4.14. "Prețuri protejate" înseamnă prețul lunar și prețul anual capturate pentru Membru la prima activare a unui Abonament aferent unui Plan cu Plată, în cuantumul afișat și acceptat pentru Kluppi+ Lunar și Kluppi+ Anual la momentul respectivei activări. Prețurile protejate rămân aplicabile atât timp cât Abonamentul este neîntrerupt, în condițiile art. 37.
 
-4.15. „Serviciul Kluppi” sau „Serviciul” înseamnă serviciul digital furnizat de Kluppi, astfel cum este descris la art. 2.2, și nu include produsele sau serviciile comercializate de Parteneri.
+4.15. "Serviciul Kluppi" sau "Serviciul" înseamnă serviciul digital furnizat de Kluppi, astfel cum este descris la art. 2.2, și nu include produsele sau serviciile comercializate de Parteneri.
 
-4.16. „Termenii” înseamnă prezentul document, în versiunea acceptată de Membru, împreună cu documentele încorporate expres prin referire.
+4.16. "Termenii" înseamnă prezentul document, în versiunea acceptată de Membru, împreună cu documentele încorporate expres prin referire.
 
-4.17. „Programul de recomandări” înseamnă mecanismul oficial prin care un Membru poate invita alte persoane să își creeze propriul Cont Kluppi și poate primi Credit de recomandare, în condițiile prezenților Termeni.
+4.17. "Programul de recomandări" înseamnă mecanismul oficial prin care un Membru poate invita alte persoane să își creeze propriul Cont Kluppi și poate primi Credit de recomandare, în condițiile prezenților Termeni.
 
-4.18. „Link de recomandare” sau „Cod de recomandare” înseamnă linkul, codul sau identificatorul unic pus la dispoziția unui Membru pentru invitarea altor persoane în Kluppi. Codul de recomandare este distinct de Codurile aferente Ofertelor Partenerilor și nu conferă, prin el însuși, acces la o Ofertă.
+4.18. "Link de recomandare" sau "Cod de recomandare" înseamnă linkul, codul sau identificatorul unic pus la dispoziția unui Membru pentru invitarea altor persoane în Kluppi. Codul de recomandare este distinct de Codurile aferente Ofertelor Partenerilor și nu conferă, prin el însuși, acces la o Ofertă.
 
-4.19. „Credit de recomandare” înseamnă beneficiul exprimat în luni de acces la Planul cu Plată acordat de Kluppi unui Membru în cadrul Programului de recomandări, care poate fi utilizat pentru prima activare a unui Abonament aferent unui Plan cu Plată sau pentru reducerea prețului unei reînnoiri ulterioare, în condițiile Capitolului X.
+4.19. "Credit de recomandare" înseamnă beneficiul exprimat în luni de acces la Planul cu Plată acordat de Kluppi unui Membru în cadrul Programului de recomandări, care poate fi utilizat pentru prima activare a unui Abonament aferent unui Plan cu Plată sau pentru reducerea prețului unei reînnoiri ulterioare, în condițiile Capitolului X.
 
-4.20. „Cod promoțional” înseamnă codul, voucherul sau mecanismul electronic pus la dispoziție de Kluppi pentru aplicarea unei reduceri sau a unui alt beneficiu asupra prețului unui Plan cu Plată.
+4.20. "Cod promoțional" înseamnă codul, voucherul sau mecanismul electronic pus la dispoziție de Kluppi pentru aplicarea unei reduceri sau a unui alt beneficiu asupra prețului unui Plan cu Plată.
 
-4.21. „Lei” înseamnă moneda națională a României (RON).
+4.21. "Lei" înseamnă moneda națională a României (RON).
 
 ## Art. 5. Acceptarea Termenilor și încheierea contractului
 
@@ -158,7 +158,7 @@ c. Membrul acceptă prezenții Termeni;
 
 d. Membrul solicită expres activarea imediată a Abonamentului, potrivit art. 42;
 
-e. Membrul utilizează funcția „Continuă la plată” pentru a accesa pagina procesatorului de plăți, iar acțiunea finală prin care transmite comanda ce implică plata este indicată printr-o formulare care arată clar și neechivoc obligația de plată;
+e. Membrul utilizează funcția "Continuă la plată" pentru a accesa pagina procesatorului de plăți, iar acțiunea finală prin care transmite comanda ce implică plata este indicată printr-o formulare care arată clar și neechivoc obligația de plată;
 
 f. plata inițială este autorizată sau confirmată prin procesatorul de plăți; și
 
@@ -580,9 +580,9 @@ d. regulile privind caracterul dedicat al Ofertei;
 
 e. drepturile legale ale Membrului.
 
-16.4. Ofertele care beneficiază de o Plasare Promovată sunt marcate vizibil cu mențiunea „Promovat” sau cu o mențiune echivalentă, în orice spațiu în care plasarea influențează poziția, evidențierea sau includerea Ofertei.
+16.4. Ofertele care beneficiază de o Plasare Promovată sunt marcate vizibil cu mențiunea "Promovat" sau cu o mențiune echivalentă, în orice spațiu în care plasarea influențează poziția, evidențierea sau includerea Ofertei.
 
-16.5. În catalog, ordinea implicită („Relevanță”) afișează mai întâi Ofertele din categoriile alese de Membru și apoi celelalte Oferte; în cadrul fiecărui grup, Ofertele adăugate mai recent apar înaintea celor mai vechi. Membrul poate ordona Ofertele după noutate sau după data expirării și le poate filtra după categorie, oraș sau termenul căutat. La filtrarea după oraș, Ofertele care pot fi utilizate fizic în orașul respectiv apar înaintea Ofertelor online. Plasările Promovate pot modifica această ordine numai în condițiile art. 16.4.
+16.5. În catalog, ordinea implicită ("Relevanță") afișează mai întâi Ofertele din categoriile alese de Membru și apoi celelalte Oferte; în cadrul fiecărui grup, Ofertele adăugate mai recent apar înaintea celor mai vechi. Membrul poate ordona Ofertele după noutate sau după data expirării și le poate filtra după categorie, oraș sau termenul căutat. La filtrarea după oraș, Ofertele care pot fi utilizate fizic în orașul respectiv apar înaintea Ofertelor online. Plasările Promovate pot modifica această ordine numai în condițiile art. 16.4.
 
 ## Art. 17. Platforma și comunicările privind Ofertele
 
@@ -1198,7 +1198,7 @@ e. înțelege că anularea reînnoirii oprește plățile viitoare, dar nu afect
 
 32.15. Dacă o sumă a fost debitată incorect sau de mai multe ori pentru aceeași perioadă, Membrul trebuie să informeze Kluppi la accounts@kluppi.com. Kluppi va verifica situația și va restitui sumele încasate nejustificat, dacă eroarea este confirmată.
 
-32.16. Când este necesară validarea cardului, inclusiv dacă un Cod promoțional sau Creditul de recomandare acoperă integral prima plată, suma de validare este afișată înainte de confirmarea plății. Pentru validarea în valoare de 0,10 lei, Kluppi inițiază restituirea integrală pe aceeași metodă de plată, fără a reține un comision, cât mai curând și cel târziu în 15 zile lucrătoare de la debitare. Momentul creditării efective depinde și de procesarea prestatorilor de servicii de plată, fără a limita drepturile legale ale Membrului.
+32.16. Când este necesară validarea cardului, inclusiv dacă un Cod promoțional sau Creditul de recomandare acoperă integral prima plată, suma de validare este afișată înainte de confirmarea plății. Pentru validarea în valoare de 0.10 lei, Kluppi inițiază restituirea integrală pe aceeași metodă de plată, fără a reține un comision, cât mai curând și cel târziu în 15 zile lucrătoare de la debitare. Momentul creditării efective depinde și de procesarea prestatorilor de servicii de plată, fără a limita drepturile legale ale Membrului.
 
 ## Art. 33. Perioada de facturare și reînnoirea automată
 
@@ -1476,9 +1476,9 @@ d. sumele datorate vor fi rambursate în condițiile legii;
 
 e. poate fi reținută, dacă sunt îndeplinite condițiile legale, suma proporțională aferentă Serviciului deja furnizat.
 
-41.4. Pe toată durata perioadei legale de retragere, funcția de retragere va fi afișată în mod vizibil pe interfața online, va fi ușor accesibilă și va fi indicată prin formularea „Retrage-te din contract aici”, „Retrage-te din contract” sau printr-o altă formulare similară, clară și lipsită de ambiguitate.
+41.4. Pe toată durata perioadei legale de retragere, funcția de retragere va fi afișată în mod vizibil pe interfața online, va fi ușor accesibilă și va fi indicată prin formularea "Retrage-te din contract aici", "Retrage-te din contract" sau printr-o altă formulare similară, clară și lipsită de ambiguitate.
 
-41.5. Transmiterea definitivă a retragerii va necesita activarea unei funcții distincte indicate prin formularea „Confirmă retragerea” sau printr-o formulare echivalentă.
+41.5. Transmiterea definitivă a retragerii va necesita activarea unei funcții distincte indicate prin formularea "Confirmă retragerea" sau printr-o formulare echivalentă.
 
 41.6. Dacă perioada legală de 14 zile a expirat, Platforma va informa Membrul că:
 
@@ -1490,7 +1490,7 @@ c. următoarea plată recurentă nu va mai fi procesată;
 
 d. nu se acordă o rambursare proporțională pentru perioada rămasă, cu excepția cazurilor prevăzute de lege.
 
-41.7. Funcția de anulare a reînnoirii după expirarea perioadei de retragere poate fi indicată prin formularea „Anulează abonamentul”, „Anulează planul” sau o formulare echivalentă, iar confirmarea finală poate fi indicată prin formularea „Confirmă anularea abonamentului” sau printr-o formulare echivalentă.
+41.7. Funcția de anulare a reînnoirii după expirarea perioadei de retragere poate fi indicată prin formularea "Anulează abonamentul", "Anulează planul" sau o formulare echivalentă, iar confirmarea finală poate fi indicată prin formularea "Confirmă anularea abonamentului" sau printr-o formulare echivalentă.
 
 41.8. Înainte de confirmare, Platforma va afișa data exactă la care accesul încetează și, după caz, informațiile privind rambursarea.
 
@@ -1518,7 +1518,7 @@ e. pentru retragere, conținutul declarației transmise de Membru, inclusiv date
 
 42.3. Căsuța privind activarea imediată va avea următorul conținut sau un conținut echivalent, clar și lipsit de ambiguitate:
 
-„Solicit activarea imediată a Abonamentului Kluppi+ și începerea furnizării Serviciului Kluppi, înainte de expirarea perioadei de retragere de 14 zile. Înțeleg că, dacă mă retrag în acest interval, pot datora suma aferentă Serviciului furnizat până la momentul retragerii, proporțională cu perioada în care am avut acces, în condițiile legii.”
+"Solicit activarea imediată a Abonamentului Kluppi+ și începerea furnizării Serviciului Kluppi, înainte de expirarea perioadei de retragere de 14 zile. Înțeleg că, dacă mă retrag în acest interval, pot datora suma aferentă Serviciului furnizat până la momentul retragerii, proporțională cu perioada în care am avut acces, în condițiile legii."
 
 42.4. Dacă Membrul nu bifează căsuța privind activarea imediată, acesta nu va putea finaliza achiziția și activarea Abonamentului prin fluxul standard de plată. Într-o asemenea situație, Membrul poate continua utilizarea Planului Gratuit, în condițiile aplicabile acestuia.
 
@@ -1706,7 +1706,7 @@ h. lipsa unei rambursări proporționale pentru o închidere voluntară după ex
 
 46.4. Închiderea va fi efectuată numai după o confirmare distinctă și neechivocă a Membrului.
 
-46.5. Dacă Membrul are un Abonament activ și dorește să își păstreze accesul până la sfârșitul perioadei deja plătite, acesta trebuie să utilizeze funcția „Anulează abonamentul” sau „Anulează planul”, nu funcția „Închide contul”.
+46.5. Dacă Membrul are un Abonament activ și dorește să își păstreze accesul până la sfârșitul perioadei deja plătite, acesta trebuie să utilizeze funcția "Anulează abonamentul" sau "Anulează planul", nu funcția "Închide contul".
 
 46.6. După închiderea Contului:
 

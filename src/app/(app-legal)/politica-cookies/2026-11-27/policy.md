@@ -14,7 +14,7 @@ Cookies sunt fișiere de mici dimensiuni plasate pe dispozitivul dumneavoastră 
 
 Pe lângă cookies, site-ul și aplicația pot utiliza și tehnologii similare, cum ar fi identificatori online, scripturi, taguri, pixeli, local storage sau instrumente de analiză. Aceste tehnologii pot funcționa prin stocarea de informații pe dispozitiv sau prin accesarea unor informații transmise automat atunci când utilizați site-ul ori aplicația.
 
-În această Politică, termenul „cookies” include, după caz, și aceste tehnologii similare.
+În această Politică, termenul "cookies" include, după caz, și aceste tehnologii similare.
 
 Art. 4 alin. (5) din Legea nr. 506/2004 cere informare și acord înainte de stocarea sau accesarea informațiilor pe dispozitiv, cu excepțiile tehnice limitate din alin. (6), inclusiv când operațiunea este strict necesară pentru serviciul cerut de utilizator. O tehnologie fără cookie nu este exceptată automat: contează ce informații accesează și de ce.
 
@@ -124,7 +124,7 @@ Aplicația nu folosește Google Analytics, Vercel Web Analytics ori cookies de m
 
 Aceste tehnologii ne ajută să înțelegem modul în care este utilizat site-ul, câte persoane accesează pagina, din ce surse ajung pe site, ce interacțiuni au loc pe pagină și cum putem îmbunătăți experiența utilizatorilor și eficiența site-ului.
 
-Pe kluppi.com, Google Tag Manager, Google Analytics, Vercel Web Analytics și Vercel Speed Insights se încarcă numai după alegerea „Accept” și nu se încarcă după „Refuz”.
+Pe kluppi.com, Google Tag Manager, Google Analytics, Vercel Web Analytics și Vercel Speed Insights se încarcă numai după alegerea "Accept" și nu se încarcă după "Refuz".
 
 Tehnologie | Scop | Cine o folosește | Durată | Acord
 
@@ -136,13 +136,13 @@ Google Analytics, _ga | Distinge vizitatorii pentru statistici | Google / Kluppi
 
 Google Analytics, _ga_LNKD7TBG3N | Menține starea sesiunii de analiză pentru proprietatea Kluppi | Google / Kluppi | Până la 2 ani, conform setărilor Google Analytics | Da
 
-Vercel Web Analytics | Statistici privind vizitele pe site | Vercel | Nu se aplică; tehnologia nu setează cookie propriu | Da, este încărcat numai după „Accept”
+Vercel Web Analytics | Statistici privind vizitele pe site | Vercel | Nu se aplică; tehnologia nu setează cookie propriu | Da, este încărcat numai după "Accept"
 
-Vercel Speed Insights | Măsoară performanța paginilor prin informații citite de script din browser și trimise la Vercel | Vercel | Nu se aplică; tehnologia nu setează cookie propriu | Da, este încărcat numai după „Accept”
+Vercel Speed Insights | Măsoară performanța paginilor prin informații citite de script din browser și trimise la Vercel | Vercel | Nu se aplică; tehnologia nu setează cookie propriu | Da, este încărcat numai după "Accept"
 
 Google Analytics poate utiliza cookies precum _ga și _ga_LNKD7TBG3N pentru a distinge utilizatorii și pentru a genera statistici privind utilizarea site-ului. Aceste tehnologii sunt utilizate numai după acceptarea cookies și tehnologiilor similare care nu sunt strict necesare.
 
-Google Tag Manager este utilizat pentru administrarea instrumentelor de măsurare acceptate de utilizator și nu este încărcat înainte de alegerea „Accept”. Inventarul instrumentelor utilizate este prezentat în tabelul de mai sus.
+Google Tag Manager este utilizat pentru administrarea instrumentelor de măsurare acceptate de utilizator și nu este încărcat înainte de alegerea "Accept". Inventarul instrumentelor utilizate este prezentat în tabelul de mai sus.
 
 ## 6.3. Tehnologii pentru codurile de verificare și comunicări
 
@@ -192,13 +192,13 @@ Kluppi nu vinde datele colectate prin cookies. Informații despre destinatari ș
 
 Puteți accepta sau refuza cookies și tehnologiile similare care nu sunt strict necesare prin bannerul afișat pe site.
 
-În prezent, bannerul Kluppi include opțiunile „Refuz” și „Accept”.
+În prezent, bannerul Kluppi include opțiunile "Refuz" și "Accept".
 
 Puteți controla sau șterge cookies și prin setările browserului utilizat. Majoritatea browserelor permit blocarea, ștergerea sau limitarea cookies. Modul de administrare depinde de browserul și dispozitivul utilizat.
 
 Dacă ștergeți cookies din browser, este posibil ca opțiunea exprimată anterior privind cookies să fie ștearsă și să vi se solicite din nou exprimarea unei opțiuni la o vizită ulterioară.
 
-Vă puteți schimba oricând alegerea, inclusiv retrage acordul, prin linkul „Setări cookies” din subsolul site-ului kluppi.com, care redeschide opțiunile. Retragerea oprește folosirea tehnologiilor opționale pentru care ați retras acordul și nu împiedică folosirea funcțiilor de bază.
+Vă puteți schimba oricând alegerea, inclusiv retrage acordul, prin linkul "Setări cookies" din subsolul site-ului kluppi.com, care redeschide opțiunile. Retragerea oprește folosirea tehnologiilor opționale pentru care ați retras acordul și nu împiedică folosirea funcțiilor de bază.
 
 Pe app.kluppi.com, cele două scopuri opționale sunt dezactivate la lansare. Înainte de introducerea lor, vom actualiza această Politică și vom pune la dispoziție opțiuni separate pentru măsurarea utilizării aplicației și pentru diagnosticul tehnic din browser.
 

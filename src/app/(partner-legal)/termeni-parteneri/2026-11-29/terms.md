@@ -6,14 +6,14 @@ Data ultimei actualizări: 29 noiembrie 2026
 
 ## Art. 1. Operatorul Kluppi
 
-1.1. Platforma și serviciul Kluppi sunt operate de DRMX KALEIDOSCOPE LUX DIGITAL S.R.L., societate înființată și funcționând potrivit legii române, cu sediul social în Târgoviște, str. Col. Ion Nicolin, nr. 2A, bl. 61B, sc. A, et. 2, ap. 10, înregistrată la Oficiul Registrului Comerțului sub nr. J2020000816159, având cod unic de înregistrare 42919124, denumită în continuare „Kluppi”.
+1.1. Platforma și serviciul Kluppi sunt operate de DRMX KALEIDOSCOPE LUX DIGITAL S.R.L., societate înființată și funcționând potrivit legii române, cu sediul social în Târgoviște, str. Col. Ion Nicolin, nr. 2A, bl. 61B, sc. A, et. 2, ap. 10, înregistrată la Oficiul Registrului Comerțului sub nr. J2020000816159, având cod unic de înregistrare 42919124, denumită în continuare "Kluppi".
 
 1.2. Kluppi poate fi contactată folosind următoarele date:
 
 * adresă de corespondență dedicată partenerilor: partners@kluppi.com;
 * număr de telefon: +40 731 394 895.
 
-1.3. Prezenții Termeni și condiții, denumiți în continuare „Termenii”, reglementează condițiile generale în care:
+1.3. Prezenții Termeni și condiții, denumiți în continuare "Termenii", reglementează condițiile generale în care:
 
 1. Partenerul propune și pune la dispoziția Membrilor Oferte dedicate;
 
@@ -37,33 +37,33 @@ Data ultimei actualizări: 29 noiembrie 2026
 
 În cuprinsul Termenilor, cuvintele și expresiile de mai jos vor avea următoarele semnificații:
 
-3.1. „Partener” înseamnă profesionistul ale cărui date de identificare sunt comunicate Kluppi și consemnate în evidența colaborării și care acceptă Termenii pentru a propune și pune la dispoziția Membrilor una sau mai multe Oferte. Kluppi și Partenerul sunt denumiți individual „Partea” și împreună „Părțile”.
+3.1. "Partener" înseamnă profesionistul ale cărui date de identificare sunt comunicate Kluppi și consemnate în evidența colaborării și care acceptă Termenii pentru a propune și pune la dispoziția Membrilor una sau mai multe Oferte. Kluppi și Partenerul sunt denumiți individual "Partea" și împreună "Părțile".
 
-3.2. „Contract” înseamnă raportul contractual dintre Kluppi și Partener, constituit din versiunea Termenilor acceptată de Partener, Fișele Ofertelor aprobate și, dacă este cazul, Comenzile de Promovare acceptate separat.
+3.2. "Contract" înseamnă raportul contractual dintre Kluppi și Partener, constituit din versiunea Termenilor acceptată de Partener, Fișele Ofertelor aprobate și, dacă este cazul, Comenzile de Promovare acceptate separat.
 
-3.3. „Platforma Kluppi” înseamnă site-ul, portalul destinat Membrilor, aplicația, sistemele de comunicare și celelalte interfețe operate sau utilizate de Kluppi pentru prezentarea și furnizarea accesului la Oferte.
+3.3. "Platforma Kluppi" înseamnă site-ul, portalul destinat Membrilor, aplicația, sistemele de comunicare și celelalte interfețe operate sau utilizate de Kluppi pentru prezentarea și furnizarea accesului la Oferte.
 
-3.4. „Membru” înseamnă persoana fizică ce deține un cont Kluppi valabil, indiferent de planul de acces utilizat.
+3.4. "Membru" înseamnă persoana fizică ce deține un cont Kluppi valabil, indiferent de planul de acces utilizat.
 
-3.5. „Membru Gratuit” înseamnă Membrul care utilizează planul gratuit Kluppi și are acces la beneficiile incluse în respectivul plan.
+3.5. "Membru Gratuit" înseamnă Membrul care utilizează planul gratuit Kluppi și are acces la beneficiile incluse în respectivul plan.
 
-3.6. „Membru Plătitor” înseamnă Membrul care deține un abonament Kluppi cu plată valabil și activ.
+3.6. "Membru Plătitor" înseamnă Membrul care deține un abonament Kluppi cu plată valabil și activ.
 
-3.7. „Ofertă” înseamnă beneficiul comercial pus la dispoziția Membrilor de către Partener, precum o reducere procentuală, o reducere în valoare fixă, un voucher, transport gratuit, un cadou, acces anticipat sau orice alt avantaj convenit printr-o Fișă a Ofertei.
+3.7. "Ofertă" înseamnă beneficiul comercial pus la dispoziția Membrilor de către Partener, precum o reducere procentuală, o reducere în valoare fixă, un voucher, transport gratuit, un cadou, acces anticipat sau orice alt avantaj convenit printr-o Fișă a Ofertei.
 
-3.8. „Cod” înseamnă codul de reducere, voucherul, linkul de acces, mecanismul de activare sau orice alt identificator utilizat pentru acordarea unei Oferte.
+3.8. "Cod" înseamnă codul de reducere, voucherul, linkul de acces, mecanismul de activare sau orice alt identificator utilizat pentru acordarea unei Oferte.
 
-3.9. „Fișa Ofertei” înseamnă înregistrarea condițiilor concrete ale unei Oferte, astfel cum sunt afișate Partenerului spre verificare și aprobare în pagina de previzualizare a Ofertei și păstrate de Kluppi împreună cu dovada aprobării. Dacă Părțile convin expres utilizarea unui alt mijloc scris pentru o anumită Ofertă, Fișa Ofertei poate fi documentată și prin acel mijloc.
+3.9. "Fișa Ofertei" înseamnă înregistrarea condițiilor concrete ale unei Oferte, astfel cum sunt afișate Partenerului spre verificare și aprobare în pagina de previzualizare a Ofertei și păstrate de Kluppi împreună cu dovada aprobării. Dacă Părțile convin expres utilizarea unui alt mijloc scris pentru o anumită Ofertă, Fișa Ofertei poate fi documentată și prin acel mijloc.
 
-3.10. „Ciclu de Campanie” înseamnă perioada în care o Ofertă este publicată și pusă la dispoziția Membrilor, astfel cum este stabilită în Fișa Ofertei.
+3.10. "Ciclu de Campanie" înseamnă perioada în care o Ofertă este publicată și pusă la dispoziția Membrilor, astfel cum este stabilită în Fișa Ofertei.
 
-3.11. „Plasare Promovată” înseamnă un serviciu opțional și cu plată prin care Partenerul beneficiază de vizibilitate suplimentară, prioritară sau evidențiată în canalele Kluppi.
+3.11. "Plasare Promovată" înseamnă un serviciu opțional și cu plată prin care Partenerul beneficiază de vizibilitate suplimentară, prioritară sau evidențiată în canalele Kluppi.
 
-3.12. „Comandă de Promovare” înseamnă documentul separat prin care Părțile convin serviciile, perioada, prețul și condițiile unei Plasări Promovate.
+3.12. "Comandă de Promovare" înseamnă documentul separat prin care Părțile convin serviciile, perioada, prețul și condițiile unei Plasări Promovate.
 
-3.13. „Date Agregate” înseamnă informații statistice prezentate la nivel de campanie sau grup și structurate astfel încât să nu permită identificarea directă sau indirectă, prin mijloace rezonabile, a unui anumit Membru.
+3.13. "Date Agregate" înseamnă informații statistice prezentate la nivel de campanie sau grup și structurate astfel încât să nu permită identificarea directă sau indirectă, prin mijloace rezonabile, a unui anumit Membru.
 
-3.14. „Canale Publice Interzise” înseamnă, pentru Oferta specifică Kluppi: agregatoarele publice de cupoane sau coduri de reducere; paginile promoționale accesibile publicului larg; bannerele sau comunicările publice prin care Codul este dezvăluit; fluxurile publice de afiliere; informațiile transmise afiliaților pentru redistribuire publică; fluxurile standardizate de bun-venit sau abandon de coș accesibile, în mod obișnuit, oricărui consumator; postările publice în rețele sociale prin care Codul sau Oferta specifică Kluppi este dezvăluită publicului larg.
+3.14. "Canale Publice Interzise" înseamnă, pentru Oferta specifică Kluppi: agregatoarele publice de cupoane sau coduri de reducere; paginile promoționale accesibile publicului larg; bannerele sau comunicările publice prin care Codul este dezvăluit; fluxurile publice de afiliere; informațiile transmise afiliaților pentru redistribuire publică; fluxurile standardizate de bun-venit sau abandon de coș accesibile, în mod obișnuit, oricărui consumator; postările publice în rețele sociale prin care Codul sau Oferta specifică Kluppi este dezvăluită publicului larg.
 
 # CAPITOLUL II. CADRUL COLABORĂRII ȘI APROBAREA OFERTELOR
 
@@ -83,7 +83,7 @@ Data ultimei actualizări: 29 noiembrie 2026
 
 4.7. Kluppi transmite fără întârziere Partenerului, la adresa de e-mail comunicată pentru colaborare, confirmarea aprobării, o copie a Fișei Ofertei aprobate și copia Termenilor acceptați sau un link stabil către acea versiune, din care Termenii pot fi descărcați. Atunci când Oferta a fost programată, confirmarea indică și data ori perioada programării.
 
-4.8. Numele afișat, logo-ul, adresa site-ului de prezentare, sloganul, descrierea „Despre Partener” și fotografia de prezentare fac parte din profilul comun al Partenerului. Partenerul le poate actualiza oricând. Kluppi le poate actualiza oricând folosind materiale furnizate sau aprobate de Partener și poate redacta ori revizui textele de prezentare pe baza informațiilor confirmate de acesta.
+4.8. Numele afișat, logo-ul, adresa site-ului de prezentare, sloganul, descrierea "Despre Partener" și fotografia de prezentare fac parte din profilul comun al Partenerului. Partenerul le poate actualiza oricând. Kluppi le poate actualiza oricând folosind materiale furnizate sau aprobate de Partener și poate redacta ori revizui textele de prezentare pe baza informațiilor confirmate de acesta.
 
 Versiunea curentă a profilului se poate afișa pe cardurile și paginile tuturor Ofertelor Partenerului. Actualizarea profilului nu cere o nouă aprobare a Ofertelor, nu anulează aprobările existente și nu întrerupe publicarea acestora.
 
@@ -269,9 +269,9 @@ Kluppi nu răspunde pentru utilizările multiple pe care sistemele Partenerului 
 
 14.5. Kluppi poate refuza materiale care sunt ilegale, încalcă drepturile terților, sunt înșelătoare, sunt incompatibile cu standardele editoriale, prezintă un risc reputațional ori de securitate sau nu respectă cerințele tehnice.
 
-14.6. Kluppi afișează numai Ofertele active, al căror Ciclu de Campanie a început și nu s-a încheiat. Ofertele marcate „doar Kluppi+” sunt vizibile tuturor Membrilor, dar nu sunt incluse în alocarea lunară a Ofertelor pentru Membrii Gratuiți.
+14.6. Kluppi afișează numai Ofertele active, al căror Ciclu de Campanie a început și nu s-a încheiat. Ofertele marcate "doar Kluppi+" sunt vizibile tuturor Membrilor, dar nu sunt incluse în alocarea lunară a Ofertelor pentru Membrii Gratuiți.
 
-În catalog, ordinea implicită, denumită „Relevanță”, afișează mai întâi Ofertele din categoriile alese de Membru și apoi celelalte Oferte; în cadrul fiecăruia dintre aceste grupuri, Ofertele adăugate mai recent apar înaintea celor mai vechi. Membrul poate alege ordonarea după noutate sau după data expirării și poate filtra Ofertele după categorie, oraș ori termenul căutat. La filtrarea după oraș, Ofertele care pot fi utilizate fizic în orașul respectiv apar înaintea Ofertelor online.
+În catalog, ordinea implicită, denumită "Relevanță", afișează mai întâi Ofertele din categoriile alese de Membru și apoi celelalte Oferte; în cadrul fiecăruia dintre aceste grupuri, Ofertele adăugate mai recent apar înaintea celor mai vechi. Membrul poate alege ordonarea după noutate sau după data expirării și poate filtra Ofertele după categorie, oraș ori termenul căutat. La filtrarea după oraș, Ofertele care pot fi utilizate fizic în orașul respectiv apar înaintea Ofertelor online.
 
 Pentru Membrii Gratuiți, Ofertele lunare sunt alocate automat dintre Ofertele eligibile care au cel puțin un Cod activ. Ofertele din categoriile alese de Membru au prioritate; între Ofertele cu aceeași prioritate, selecția este aleatorie. Kluppi nu garantează Partenerului o anumită poziție sau un număr minim de afișări. Plasările Promovate convenite separat sunt supuse art. 14.8 și Comenzii de Promovare aplicabile.
 
@@ -363,7 +363,7 @@ Pentru Membrii Gratuiți, Ofertele lunare sunt alocate automat dintre Ofertele e
 
 ## Art. 19. Confidențialitatea
 
-19.1. „Informații Confidențiale” înseamnă informațiile nepublice comunicate de o Parte celeilalte în legătură cu Contractul, inclusiv: strategii; planuri comerciale; rate carduri; prețuri negociate; rezultate și rapoarte nepublice; informații tehnice; date financiare; Coduri înainte de lansare și în afara accesului destinat Membrilor; condiții comerciale; know-how; informații privind furnizorii și colaboratorii; documentație marcată sau identificată în mod rezonabil drept confidențială.
+19.1. "Informații Confidențiale" înseamnă informațiile nepublice comunicate de o Parte celeilalte în legătură cu Contractul, inclusiv: strategii; planuri comerciale; rate carduri; prețuri negociate; rezultate și rapoarte nepublice; informații tehnice; date financiare; Coduri înainte de lansare și în afara accesului destinat Membrilor; condiții comerciale; know-how; informații privind furnizorii și colaboratorii; documentație marcată sau identificată în mod rezonabil drept confidențială.
 
 19.2. Nu sunt Informații Confidențiale informațiile care: erau publice la momentul comunicării; devin publice fără încălcarea Contractului; erau deținute legal de Partea primitoare; au fost obținute legal de la o terță parte; au fost dezvoltate independent; trebuie divulgate potrivit legii sau unei dispoziții obligatorii (caz în care Partea primitoare va informa cealaltă Parte în prealabil, în măsura permisă de lege).
 
@@ -399,11 +399,11 @@ Răspunderea prevăzută în prezentul articol este supusă plafoanelor și exce
 
 21.5. Kluppi răspunde față de Partener pentru prejudiciile directe care rezultă din: utilizarea neautorizată culpabilă a materialelor Partenerului; modificarea neautorizată a condițiilor Ofertei; comunicări create exclusiv de Kluppi care încalcă legea sau drepturile terților; încălcarea culpabilă a obligațiilor privind datele și confidențialitatea; încălcarea obligațiilor asumate expres printr-o Comandă de Promovare.
 
-21.6. Sub rezerva art. 21.7 și 21.8, răspunderea totală cumulată a fiecărei Părți rezultată din sau în legătură cu prezentul Contract, pentru evenimente produse într-o perioadă de 12 luni consecutive, nu va depăși valoarea mai mare dintre: valoarea netă totală, fără TVA, a Comenzilor de Promovare facturate sau datorate în mod valabil în cele 12 luni anterioare evenimentului care a generat răspunderea; și suma de 10.000 RON.
+21.6. Sub rezerva art. 21.7 și 21.8, răspunderea totală cumulată a fiecărei Părți rezultată din sau în legătură cu prezentul Contract, pentru evenimente produse într-o perioadă de 12 luni consecutive, nu va depăși valoarea mai mare dintre: valoarea netă totală, fără TVA, a Comenzilor de Promovare facturate sau datorate în mod valabil în cele 12 luni anterioare evenimentului care a generat răspunderea; și suma de 10,000 RON.
 
 Pretențiile rezultate din același eveniment, din aceeași cauză sau dintr-o serie de evenimente legate între ele vor fi considerate o singură pretenție în scopul aplicării prezentului plafon.
 
-21.7. Pentru prejudiciile rezultate din încălcarea, fără intenție și fără culpă gravă, a obligațiilor privind: confidențialitatea; protecția datelor cu caracter personal; sau utilizarea neautorizată a drepturilor de proprietate intelectuală ale celeilalte Părți, răspunderea totală cumulată a Părții responsabile nu va depăși valoarea mai mare dintre: suma de 25.000 RON; și de două ori valoarea netă totală, fără TVA, a Comenzilor de Promovare facturate sau datorate în mod valabil în cele 12 luni anterioare evenimentului care a generat răspunderea.
+21.7. Pentru prejudiciile rezultate din încălcarea, fără intenție și fără culpă gravă, a obligațiilor privind: confidențialitatea; protecția datelor cu caracter personal; sau utilizarea neautorizată a drepturilor de proprietate intelectuală ale celeilalte Părți, răspunderea totală cumulată a Părții responsabile nu va depăși valoarea mai mare dintre: suma de 25,000 RON; și de două ori valoarea netă totală, fără TVA, a Comenzilor de Promovare facturate sau datorate în mod valabil în cele 12 luni anterioare evenimentului care a generat răspunderea.
 
 21.8. Limitările de răspundere prevăzute la art. 21.6 și 21.7 nu se aplică în cazul:
 

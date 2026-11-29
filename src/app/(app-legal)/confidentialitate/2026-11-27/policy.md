@@ -106,7 +106,7 @@ Pentru fiecare scop, datele folosite și temeiul juridic sunt detaliate în sec�
 
 # 4. Temeiurile care justifică prelucrările noastre
 
-Prelucrările descrise în această Politică se întemeiază, după caz, pe următoarele temeiuri juridice prevăzute de Regulamentul (UE) 2016/679 privind protecția datelor cu caracter personal („GDPR”): executarea contractului sau demersuri făcute la cererea dumneavoastră înainte de încheierea acestuia, îndeplinirea obligațiilor legale, interesul legitim al Kluppi și consimțământul dumneavoastră, atunci când acesta este necesar.
+Prelucrările descrise în această Politică se întemeiază, după caz, pe următoarele temeiuri juridice prevăzute de Regulamentul (UE) 2016/679 privind protecția datelor cu caracter personal ("GDPR"): executarea contractului sau demersuri făcute la cererea dumneavoastră înainte de încheierea acestuia, îndeplinirea obligațiilor legale, interesul legitim al Kluppi și consimțământul dumneavoastră, atunci când acesta este necesar.
 
 Scop | Date folosite | Temei conform art. 6 alin. (1) GDPR
 
@@ -148,9 +148,9 @@ Beneficii aniversare, dacă introduceți voluntar data nașterii | Ziua, luna ș
 
 E-mailuri comerciale personalizate, inclusiv oferte, informații despre Parteneri și noutăți din club | E-mail, categoriile alese, orașul din facturare dacă este disponibil, data nașterii furnizată opțional și vârsta rezultată, interacțiunile în aplicație dacă sunt colectate și folosite cu acordurile necesare și dovada alegerii | Lit. a: consimțământ specific și informat, potrivit secțiunii 4.1 și Legii nr. 506/2004
 
-Analiza traficului pe kluppi.com prin Google Analytics și Vercel Web Analytics | Datele vizitei și identificatori, după instrument | Lit. a: consimțământ prealabil pentru instrumentele opționale care accesează informații din dispozitiv; instrumentele sunt încărcate numai după alegerea „Accept”
+Analiza traficului pe kluppi.com prin Google Analytics și Vercel Web Analytics | Datele vizitei și identificatori, după instrument | Lit. a: consimțământ prealabil pentru instrumentele opționale care accesează informații din dispozitiv; instrumentele sunt încărcate numai după alegerea "Accept"
 
-Măsurarea performanței paginilor kluppi.com prin Vercel Speed Insights | Date tehnice privind încărcarea și folosirea paginilor | Lit. a: consimțământ prealabil pentru accesul opțional la informațiile dispozitivului; instrumentul este încărcat numai după alegerea „Accept”
+Măsurarea performanței paginilor kluppi.com prin Vercel Speed Insights | Date tehnice privind încărcarea și folosirea paginilor | Lit. a: consimțământ prealabil pentru accesul opțional la informațiile dispozitivului; instrumentul este încărcat numai după alegerea "Accept"
 
 Atunci când prelucrarea se bazează pe consimțământ, aveți dreptul să vă retrageți consimțământul în orice moment. Retragerea consimțământului nu afectează legalitatea prelucrărilor efectuate înainte de retragere.
 
@@ -184,7 +184,7 @@ c. Cum exprimați și modificați alegerile.
 
 Când interfața pentru aceste opțiuni este disponibilă, aceasta vă permite să acceptați toate scopurile opționale, să le refuzați sau să le alegeți separat. Colectarea opțională începe numai după acord și autentificarea în cont, când Setări este disponibil; rămâne oprită pe paginile accesate fără autentificare și se oprește la deconectare.
 
-După activarea interfeței, în Setări, la „Date și rapoarte”, puteți modifica separat fiecare opțiune. Salvarea dezactivării retrage acordul pentru scopul respectiv și oprește colectarea și folosirea datelor în acel scop. Un acord ulterior permite reluarea colectării din acel moment, fără completarea retroactivă a istoricului. Retragerea nu afectează legalitatea prelucrării anterioare.
+După activarea interfeței, în Setări, la "Date și rapoarte", puteți modifica separat fiecare opțiune. Salvarea dezactivării retrage acordul pentru scopul respectiv și oprește colectarea și folosirea datelor în acel scop. Un acord ulterior permite reluarea colectării din acel moment, fără completarea retroactivă a istoricului. Retragerea nu afectează legalitatea prelucrării anterioare.
 
 Refuzul sau retragerea nu afectează funcțiile de bază ale planului ori alocarea obișnuită a Codurilor. Prelucrările strict necesare contului, furnizării Serviciului și securității au temeiurile distincte descrise în această Politică. Statisticile limitate bazate pe interes legitim sunt descrise separat la secțiunea 4.3 și pot fi oprite prin exercitarea opoziției.
 
@@ -348,7 +348,7 @@ Reprezentanții Partenerilor pot exercita aceleași drepturi cu privire la propr
 
 Kluppi este operat de DRMX KALEIDOSCOPE LUX DIGITAL S.R.L., societate înregistrată la Registrul Comerțului sub nr. J2020000816159, CUI 42919124, cu sediul social în Târgoviște, str. Col. Ion Nicolin, nr. 2A, bl. 61B, sc. A, et. 2, ap. 10, județ Dâmbovița.
 
-În sensul Regulamentului (UE) 2016/679 privind protecția datelor cu caracter personal („GDPR”), DRMX KALEIDOSCOPE LUX DIGITAL S.R.L. este operatorul datelor cu caracter personal prelucrate conform prezentei Politici.
+În sensul Regulamentului (UE) 2016/679 privind protecția datelor cu caracter personal ("GDPR"), DRMX KALEIDOSCOPE LUX DIGITAL S.R.L. este operatorul datelor cu caracter personal prelucrate conform prezentei Politici.
 
 Pentru orice întrebări, solicitări sau cereri privind această Politică sau prelucrarea datelor cu caracter personal, ne puteți contacta la accounts@kluppi.com.
 
