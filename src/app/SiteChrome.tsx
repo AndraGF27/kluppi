@@ -12,11 +12,11 @@ const socials = [
 
 // Legal links always open in a new tab (per spec).
 //
-// All three point at the LAUNCH EDITION (2026-11-27), a dated permanent archive, like the app's own footer. The undated addresses redirect
+// Each points at its document's current dated edition (Terms and Privacy 2026-11-29, Cookies 2026-11-27), a permanent archive, like the app's own footer. The undated addresses redirect
 // to the same editions (next.config.ts); the waitlist's documents of 26 June 2026 are at /<name>/2026-06-26.
 const legalLinks = [
-  { href: "/termeni-si-conditii/2026-11-27", label: "Termeni și condiții" },
-  { href: "/confidentialitate/2026-11-27", label: "Politica de confidențialitate" },
+  { href: "/termeni-si-conditii/2026-11-29", label: "Termeni și condiții" },
+  { href: "/confidentialitate/2026-11-29", label: "Politica de confidențialitate" },
   { href: "/politica-cookies/2026-11-27", label: "Politica de cookies" },
 ];
 

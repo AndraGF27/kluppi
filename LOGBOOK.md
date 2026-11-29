@@ -1780,3 +1780,8 @@ Also shipped: the "De câte ori ai…" section (pain-points carousel, "Nu ți s-
 - Files: src/app/(app-legal)/termeni-si-conditii/2026-11-27/terms.md, src/app/(app-legal)/confidentialitate/2026-11-27/policy.md, src/app/(app-legal)/politica-cookies/2026-11-27/policy.md, src/app/(partner-legal)/termeni-parteneri/2026-11-29/terms.md, public/legal/kluppi-termeni-parteneriat-2026-11-29.pdf.
 - What: „…” → "…", 0,10 → 0.10, 10.000 / 25.000 → 10,000 / 25,000. Dates and URLs unchanged. A script asserted only those characters changed. Partner PDF rebuilt (#3939ff); partner terms.md sha256 efafb342…8c00 (the app's constant follows). Also (owed from 2026-11-28): the 2026-11-29 partner Terms date was decided by Andra ("B, date it 29 November.") and shipped (aa78906).
 - Why: the lawyer, 2026-11-29: "No. Keep the 27 November date and URL if the changes are purely typographic."; Andra: "A" (all four documents). Her later "date all Nov 29" is an open question (the lawyer said to keep 27 November).
+
+## 2026-11-29 — Terms and Privacy edition 2026-11-29 (allocation order)
+- Files: `src/app/(app-legal)/termeni-si-conditii/2026-11-29/{terms.md,page.tsx}`, `src/app/(app-legal)/confidentialitate/2026-11-29/{policy.md,page.tsx}`, `src/app/SiteChrome.tsx`, `src/app/HomeFooter.tsx`, `next.config.ts`.
+- What: copies of the 2026-11-27 editions with only the header date, art. 10.2, 12.2, 87.5 (Terms) and §4.1 plus the allocation table cell (Privacy) changed, per the lawyer's texts of 2026-11-29; links and undated redirects point to the new editions (Cookies stays 2026-11-27). The 2026-11-27 folders are untouched.
+- Why: the revealed-offers-last allocation rule (kluppi-app PLAN.md RG-ALLOC-REVEALED-LAST). Not on main: waits for "ship it".
