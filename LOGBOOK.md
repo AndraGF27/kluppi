@@ -1785,3 +1785,5 @@ Also shipped: the "De câte ori ai…" section (pain-points carousel, "Nu ți s-
 - Files: `src/app/(app-legal)/termeni-si-conditii/2026-11-29/{terms.md,page.tsx}`, `src/app/(app-legal)/confidentialitate/2026-11-29/{policy.md,page.tsx}`, `src/app/SiteChrome.tsx`, `src/app/HomeFooter.tsx`, `next.config.ts`.
 - What: copies of the 2026-11-27 editions with only the header date, art. 10.2, 12.2, 87.5 (Terms) and §4.1 plus the allocation table cell (Privacy) changed, per the lawyer's texts of 2026-11-29; links and undated redirects point to the new editions (Cookies stays 2026-11-27). The 2026-11-27 folders are untouched.
 - Why: the revealed-offers-last allocation rule (kluppi-app PLAN.md RG-ALLOC-REVEALED-LAST). Not on main: waits for "ship it".
+
+- 2026-12-08 — public/Hero2,3,4,5,6,8.jpg and Reasons1-4.jpg: removed embedded metadata (EXIF, XMP, Photoshop blocks) that named Andra (Andra: "Yes, clean the 10 website pictures too"). Decoded pixels identical; build passed. The content-credential label in Hero8 and Reasons2-4 (says Canva AI was used; no name in it) is kept. Not pushed.
