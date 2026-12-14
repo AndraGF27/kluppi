@@ -9,8 +9,9 @@ export async function GET(
   _request: Request,
   { params }: { params: Promise<{ code: string }> }
 ) {
-  // Live since 2026-11-28 (Andra: "Can't we do point 3 tonight?"): until the app password comes off,
-  // a click lands on the password prompt instead of a 404 (LAUNCH_PLAN C1, "Order matters").
+  // Live since 2026-11-28 (Andra: "Can't we do point 3 tonight?"): while the app keeps its password
+  // (the soft launch keeps it and gives it to the waitlist: kluppi-app PLAN.md `RG-SOFT-LAUNCH`), a click
+  // lands on the app's password check instead of a 404 (LAUNCH_PLAN C1, "Order matters").
   const { code } = await params;
 
   if (!REFERRAL_CODE_REGEX.test(code)) {
