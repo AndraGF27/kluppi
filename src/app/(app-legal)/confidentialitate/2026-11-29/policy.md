@@ -128,6 +128,8 @@ Mesaje necesare contului, verificării prin SMS, securității, plății și mod
 
 Prevenirea fraudei, a conturilor multiple și a folosirii abuzive a codurilor; diagnosticarea erorilor | Adrese IP, hash-uri, jurnale și evenimente strict relevante | Lit. f: interesul legitim de a proteja membrii și serviciul
 
+Monitorizarea tehnică a performanței aplicației pe server prin Sentry | Date tehnice filtrate despre cererile procesate de server, inclusiv timpii de răspuns | Lit. f — interesul legitim al Kluppi de a identifica și remedia problemele de performanță și de a menține funcționarea fiabilă a aplicației
+
 Statistici limitate privind solicitarea paginilor Ofertelor și parcursul de abonare, potrivit secțiunii 4.3 | Referința Membrului, Oferta și luna, respectiv perioada de observare și etapele constatate de server; comenzi și plăți pentru rezultatul relevant | Lit. f: interesul legitim de a înțelege interesul pentru Oferte și dificultățile de abonare, cu retenție limitată și drept de opoziție
 
 Măsurarea opțională a consultărilor Ofertelor și Codurilor și a etapelor de plan, plată, upgrade, downgrade și anulare, pentru analiza utilizării și îmbunătățirea Serviciului | Evenimentele asociate contului descrise la secțiunea 2, fără datele introduse la plată | Lit. a: consimțământ prealabil; folosirea pentru personalizarea comunicărilor comerciale necesită și opțiunea corespunzătoare de marketing
