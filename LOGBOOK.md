@@ -1789,3 +1789,5 @@ Also shipped: the "De câte ori ai…" section (pain-points carousel, "Nu ți s-
 - 2026-12-08 — public/Hero2,3,4,5,6,8.jpg and Reasons1-4.jpg: removed embedded metadata (EXIF, XMP, Photoshop blocks) that named Andra (Andra: "Yes, clean the 10 website pictures too"). Decoded pixels identical; build passed. The content-credential label in Hero8 and Reasons2-4 (says Canva AI was used; no name in it) is kept. Not pushed.
 
 - 2026-12-16 · `src/app/(app-legal)/confidentialitate/2026-11-29/policy.md` · Added one row to the section 4 table (server-side Sentry performance monitoring, lit. f), edition date unchanged · Lawyer-supplied text, approved by Andra.
+
+- 2026-12-22 · `src/app/(app-legal)/politica-cookies/2026-12-22/` (new: policy.md, page.tsx) · New dated edition of the Cookie Policy: copy of 2026-11-27 with the date line set to 22 decembrie 2026 and the lawyer's replacements in sections 4, 6 and 9 (optional in-app measurement after sign-in with consent; browser diagnostics stay off) · Lawyer reply of 22 Dec, relayed by Andra. 2026-11-27 untouched; not linked or pushed.
