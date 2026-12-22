@@ -34,7 +34,7 @@ e. reținerea opțiunii privind acceptarea sau refuzarea cookies, dacă este caz
 
 f. analizarea traficului și a modului în care este utilizat site-ul;
 
-g. măsurarea eficienței site-ului și îmbunătățirea experienței utilizatorilor.
+g. măsurarea eficienței site-ului și îmbunătățirea experienței utilizatorilor;
 
 h. măsurarea opțională a utilizării aplicației app.kluppi.com, cu acordul dumneavoastră, pentru a înțelege cum este utilizată aplicația și a identifica dificultățile întâmpinate, potrivit secțiunii 4.2 lit. a din Politica de confidențialitate.
 
@@ -92,7 +92,7 @@ Site-ul kluppi.com și aplicația app.kluppi.com folosesc următoarele tehnologi
 
 Transmiterea rapoartelor Sentry din browser rămâne dezactivată. Diagnosticarea erorilor și monitorizarea tehnică a performanței pe server sunt descrise în Politica de confidențialitate.
 
-Cu acordul dumneavoastră, măsurăm utilizarea aplicației după autentificarea în cont. Măsurarea poate include consultarea Ofertelor, afișarea sau dezvăluirea Codurilor și etapele legate de plan și abonament, în condițiile descrise la secțiunea 4.2 lit. a din Politica de confidențialitate.
+Cu acordul dumneavoastră, măsurăm utilizarea aplicației după autentificarea în cont. Măsurarea poate include consultarea Ofertelor, afișarea sau dezvăluirea Codurilor și etapele legate de plan și abonament, în condițiile descrise la secțiunea 4.2 lit. a din Politica de confidențialitate. După autentificare și numai cu acordul dumneavoastră, browserul transmite către serverele Kluppi o înregistrare privind pagina consultată. Alegerea dumneavoastră este salvată în contul Kluppi.
 
 ## 6.1. Tehnologii strict necesare și funcționale
 
