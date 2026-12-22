@@ -36,7 +36,9 @@ f. analizarea traficului și a modului în care este utilizat site-ul;
 
 g. măsurarea eficienței site-ului și îmbunătățirea experienței utilizatorilor.
 
-Statisticile limitate privind solicitarea paginilor Ofertelor și parcursul de abonare, descrise la secțiunea 4.3 din Politica de confidențialitate, sunt oprite la lansare. La activare, acestea se bazează pe solicitările primite de server pentru furnizarea Serviciului, fără cereri suplimentare din browser exclusiv pentru măsurare.
+h. măsurarea opțională a utilizării aplicației app.kluppi.com, cu acordul dumneavoastră, pentru a înțelege cum este utilizată aplicația și a identifica dificultățile întâmpinate, potrivit secțiunii 4.2 lit. a din Politica de confidențialitate.
+
+Statisticile limitate privind solicitarea paginilor Ofertelor și parcursul de abonare, descrise la secțiunea 4.3 din Politica de confidențialitate, sunt în prezent dezactivate. La activare, acestea se vor baza pe solicitările primite de server pentru furnizarea Serviciului, fără cereri suplimentare trimise de browser exclusiv pentru măsurare.
 
 # 3. Ce tipuri principale de cookies există?
 
@@ -88,7 +90,7 @@ Modul în care Kluppi prelucrează datele cu caracter personal este explicat în
 
 Site-ul kluppi.com și aplicația app.kluppi.com folosesc următoarele tehnologii, în funcție de interfață.
 
-La lansare, transmiterea rapoartelor Sentry din browser este dezactivată. Diagnosticul necesar de pe server este tratat separat, potrivit Politicii de confidențialitate.
+Transmiterea rapoartelor Sentry din browser rămâne dezactivată. Diagnosticarea erorilor și monitorizarea tehnică a performanței pe server sunt descrise în Politica de confidențialitate.
 
 Cu acordul dumneavoastră, măsurăm utilizarea aplicației după autentificarea în cont. Măsurarea poate include consultarea Ofertelor, afișarea sau dezvăluirea Codurilor și etapele legate de plan și abonament, în condițiile descrise la secțiunea 4.2 lit. a din Politica de confidențialitate.
 
@@ -144,6 +146,8 @@ Google Analytics poate utiliza cookies precum _ga și _ga_LNKD7TBG3N pentru a di
 
 Google Tag Manager este utilizat pentru administrarea instrumentelor de măsurare acceptate de utilizator și nu este încărcat înainte de alegerea "Accept". Inventarul instrumentelor utilizate este prezentat în tabelul de mai sus.
 
+Măsurarea opțională a utilizării aplicației app.kluppi.com este descrisă separat la secțiunea 6 de mai sus. Opțiunea pentru această măsurare este disponibilă după autentificare, potrivit secțiunii 9.
+
 ## 6.3. Tehnologii pentru codurile de verificare și comunicări
 
 În aplicație, theMarketer transmite codurile de verificare prin SMS. Transmiterea SMS-urilor nu depinde de acceptarea instrumentelor opționale de analiză și nu reprezintă, prin ea însăși, analiză pe dispozitiv.
@@ -180,7 +184,7 @@ d. theMarketer, pentru codurile SMS de verificare;
 
 e. Supabase, pentru autentificarea în aplicație;
 
-f. Sentry, pentru diagnosticul necesar de pe server, potrivit Politicii de confidențialitate;
+f. Sentry, pentru diagnosticarea erorilor și monitorizarea tehnică a performanței aplicației pe server, potrivit Politicii de confidențialitate;
 
 g. NETOPIA, pentru pagina sa de plată și propriile tehnologii utilizate acolo;
 
@@ -190,9 +194,9 @@ Kluppi nu vinde datele colectate prin cookies. Informații despre destinatari ș
 
 # 9. Cum puteți refuza sau modifica opțiunile privind cookies
 
-Puteți accepta sau refuza cookies și tehnologiile similare care nu sunt strict necesare prin bannerul afișat pe site.
+Pe site-ul kluppi.com, puteți accepta sau refuza cookie-urile și tehnologiile similare care nu sunt strict necesare prin bannerul site-ului.
 
-În prezent, bannerul Kluppi include opțiunile "Refuz" și "Accept".
+Bannerul oferă opțiunile „Refuz” și „Accept”.
 
 Puteți controla sau șterge cookies și prin setările browserului utilizat. Majoritatea browserelor permit blocarea, ștergerea sau limitarea cookies. Modul de administrare depinde de browserul și dispozitivul utilizat.
 

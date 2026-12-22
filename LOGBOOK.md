@@ -1791,3 +1791,5 @@ Also shipped: the "De câte ori ai…" section (pain-points carousel, "Nu ți s-
 - 2026-12-16 · `src/app/(app-legal)/confidentialitate/2026-11-29/policy.md` · Added one row to the section 4 table (server-side Sentry performance monitoring, lit. f), edition date unchanged · Lawyer-supplied text, approved by Andra.
 
 - 2026-12-22 · `src/app/(app-legal)/politica-cookies/2026-12-22/` (new: policy.md, page.tsx) · New dated edition of the Cookie Policy: copy of 2026-11-27 with the date line set to 22 decembrie 2026 and the lawyer's replacements in sections 4, 6 and 9 (optional in-app measurement after sign-in with consent; browser diagnostics stay off) · Lawyer reply of 22 Dec, relayed by Andra. 2026-11-27 untouched; not linked or pushed.
+
+- 2026-12-22 · `src/app/(app-legal)/politica-cookies/2026-12-22/policy.md` · Applied the lawyer's six wording fixes to the new Cookie Policy edition (section 2 new purpose h. and limited statistics now "dezactivate", section 6 Sentry paragraph, section 6.2 pointer to app measurement, section 8 lit. f, section 9 site-banner sentences); date stays 22 decembrie 2026 · Lawyer reply of 22 Dec, relayed by Andra. Not pushed.
