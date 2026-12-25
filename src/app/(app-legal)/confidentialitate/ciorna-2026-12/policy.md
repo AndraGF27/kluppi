@@ -70,6 +70,8 @@ h. date colectate prin cookies, analytics și tehnologii similare: identificator
 
 i. date despre reprezentanții și persoanele de contact ale Partenerilor: numele, funcția sau rolul, adresa profesională de e-mail și datele de contact folosite în colaborare. Pentru persoana care aprobă online condițiile de colaborare și o Fișă a Ofertei, păstrăm și identitatea Partenerului, contul sau adresa de e-mail folosită, data și ora exactă a aprobării, confirmările și acțiunile de acceptare, identificatorii și copiile versiunilor aprobate ale condițiilor de colaborare și Fișei Ofertei, precum și dovada transmiterii confirmării. Aceste date arată cine a aprobat, în numele cărui Partener, ce versiune a aprobat și când.
 
+j. date privind accesul administrativ în conturile Membrilor.
+
 Înregistrăm autentificările administrative în conturile Membrilor și acțiunile semnificative efectuate în cadrul acestor sesiuni, cum ar fi dezvăluirea unui Cod. Pentru fiecare eveniment înregistrat păstrăm data și ora, tipul evenimentului și identificatorii administratorului și ai contului Membrului. Pentru autentificările administrative păstrăm și data și ora încheierii sesiunii, precum și identificatorul intern al sesiunii. În jurnal, acțiunile sunt atribuite administratorului care le-a efectuat.
 
 Dacă un administrator dezvăluie un Cod în contul unui Membru, păstrăm lângă acel Cod un marcaj care indică faptul că dezvăluirea a fost efectuată de un administrator. Marcajul apare doar în panoul de administrare și în copia datelor furnizată Membrului la cerere.
@@ -100,7 +102,7 @@ h. analizarea vizitelor și a performanței site-ului kluppi.com prin tehnologii
 
 i. negocierea și administrarea colaborării cu Partenerii, transmiterea comunicărilor contractuale, gestionarea aprobărilor și păstrarea dovezii privind persoana care a acceptat o anumită versiune a condițiilor de colaborare sau a Fișei Ofertei și momentul acceptării, inclusiv pentru soluționarea neînțelegerilor și apărarea drepturilor;
 
-j. evidența acțiunilor efectuate în panoul de administrare, pentru securitate, responsabilitate internă și apărarea drepturilor;
+j. evidența acțiunilor efectuate în panoul de administrare, protejarea conturilor Membrilor prin verificarea accesului administrativ în aceste conturi, atribuirea acțiunilor semnificative efectuate în timpul acestui acces și investigarea incidentelor de securitate;
 
 k. protejarea disponibilității datelor și păstrarea unei evidențe tehnice minime pentru a respecta ștergerile, retragerile și restricțiile dacă datele sunt restaurate, în condițiile secțiunii 6;
 
@@ -256,7 +258,7 @@ Potrivit configurației Kluppi, proiectele Supabase și baza de date Upstash sun
 
 # 6. Perioada pentru care stocăm datele
 
-Datele necesare furnizării serviciului sunt păstrate cât timp contul este activ. La închiderea contului, acesta este marcat ca închis, conectarea este blocată, iar adresa de e-mail și numărul de telefon sunt eliberate pentru o eventuală înscriere nouă. La închiderea contului, adresa este retrasă automat de pe lista de comunicări comerciale. Un proces automat rulează zilnic pentru aplicarea termenelor de ștergere aferente conturilor. Termenul pentru înregistrările aprobărilor Partenerilor se calculează separat, de la încetarea contractului cu Partenerul.
+Datele necesare furnizării serviciului sunt păstrate cât timp contul este activ. La închiderea contului, acesta este marcat ca închis, conectarea este blocată, iar adresa de e-mail și numărul de telefon sunt eliberate pentru o eventuală înscriere nouă. La dezabonare sau la închiderea contului, marcăm adresa ca dezabonată în lista de newsletter din Resend și încetăm trimiterile de newsletter către acea adresă. Un proces automat rulează zilnic pentru aplicarea termenelor de ștergere aferente conturilor. Termenul pentru înregistrările aprobărilor Partenerilor se calculează separat, de la încetarea contractului cu Partenerul.
 
 Categorie | Termen după închidere sau alt punct de pornire
 
@@ -272,7 +274,9 @@ Măsurarea opțională din aplicație, descrisă la secțiunea 4.2 lit. a | Cel 
 
 Conținutul și metadatele mesajelor, starea livrării și jurnalele de e-mail la Resend | 30 de zile în perioada în care contul Kluppi la Resend este activ, conform planului utilizat.
 
-Telefonul și adresa de e-mail folosite la conectare; numele și celelalte copii ale adresei de e-mail | Telefonul și adresa de e-mail folosite la conectare sunt eliberate la închiderea contului. Numele și celelalte copii sunt șterse la 180 de zile după închidere, cu excepția evidențelor minime păstrate separat potrivit termenelor pentru consimțământ, dezabonare sau un drept concret.
+Telefonul și adresa de e-mail folosite la conectare; numele și celelalte copii ale adresei de e-mail | Telefonul și adresa de e-mail folosite la conectare sunt eliberate la închiderea contului. Numele și celelalte copii sunt șterse la 180 de zile după închidere, cu excepția evidențelor minime păstrate separat potrivit termenelor pentru consimțământ, dezabonare sau un drept concret. Pentru adresa de e-mail din lista de newsletter din Resend se aplică termenul prevăzut în rândul dedicat acelei liste.
+
+Adresa de e-mail și statutul abonării la newsletter în Resend | Înregistrarea se păstrează pe durata existenței contului, inclusiv cu statutul de dezabonat, după caz. După închiderea contului, înregistrarea se șterge din Resend la prima rulare a procesului zilnic de ștergere după împlinirea a 180 de zile de la data închiderii contului.
 
 Preferințe și categorii de interes | 180 de zile după închidere
 
@@ -302,9 +306,9 @@ Date Sentry: erori, jurnale și date de performanță de tip spans sau tranzacț
 
 Evidența tehnică de restaurare, dacă este utilizată | Înregistrările transmise către Upstash expiră la 8 zile de la operațiunea consemnată. Copiile transmise cu succes sunt șterse din baza de date la prima curățare periodică după împlinirea celor 8 zile. Înregistrările netransmise sunt păstrate numai cât este necesar pentru soluționarea erorii de transmitere și verificarea măsurii de restaurare, după care sunt șterse.
 
-Copii de siguranță ale bazei de date | Păstrăm copiile criptate, cu acces restricționat, timp de cel mult 7 zile de la creare, pentru recuperarea datelor în caz de incident. Datele șterse din baza activă pot rămâne în copiile anterioare până la expirarea acestora. La restaurare, aplicăm ștergerile, retragerile și restricțiile intervenite între timp înainte de a redeschide aplicația.
+Copii de siguranță ale bazei de date | Cel mult 5 zile de la data și ora creării fiecărei copii de rezervă. Păstrăm copiile criptate, cu acces restricționat, pentru recuperarea datelor în caz de incident. Datele șterse din baza activă pot rămâne în copiile anterioare până la expirarea acestora. La restaurare, aplicăm ștergerile, retragerile și restricțiile intervenite între timp înainte de a redeschide aplicația.
 
-Jurnalul acțiunilor administrative privind un Membru | E-mailul este eliminat din înregistrarea închiderii la 180 de zile; celelalte înregistrări sunt șterse odată cu contul, la 3 ani după închidere
+Jurnalul acțiunilor administrative privind un Membru | E-mailul este eliminat din înregistrarea închiderii la 180 de zile; celelalte înregistrări sunt șterse odată cu contul, la 3 ani după închidere. Pentru înregistrările autentificărilor administrative în conturile Membrilor se aplică termenul din rândul dedicat evidenței accesului administrativ, inclusiv atunci când aceste înregistrări apar și în jurnalul acțiunilor administrative.
 
 Înregistrările autentificărilor administrative în conturile Membrilor și ale acțiunilor semnificative efectuate în cadrul acestor sesiuni | Cel mult 25 de zile de la data și ora fiecărui eveniment în baza de date activă și cel mult 30 de zile de la acel moment, inclusiv în copiile de rezervă criptate. Înregistrările aferente se șterg mai devreme din baza de date activă dacă, în urma unei opoziții admise, ștergem jurnalul de activitate al Membrului.
 
