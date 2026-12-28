@@ -1,6 +1,6 @@
 # POLITICA DE CONFIDENȚIALITATE
 
-Data ultimei actualizări: [DATA PUBLICĂRII]
+Data ultimei actualizări: 30 decembrie 2026
 
 În această Politică de confidențialitate explicăm modul în care Kluppi prelucrează datele dumneavoastră cu caracter personal în legătură cu site-ul kluppi.com, aplicația web app.kluppi.com, conturile de membru, ofertele, abonamentele și comunicările.
 

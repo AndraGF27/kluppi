@@ -1,6 +1,6 @@
 # POLITICA DE COOKIES
 
-Data ultimei actualizări: [DATA PUBLICĂRII]
+Data ultimei actualizări: 30 decembrie 2026
 
 Această Politică de cookies explică modul în care site-ul kluppi.com și aplicația web app.kluppi.com utilizează cookies, identificatori online, scripturi, taguri și alte tehnologii similare în legătură cu funcționarea site-ului și aplicației, securitatea acestora, conturile de membru și analizarea traficului site-ului.
 
