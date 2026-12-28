@@ -306,11 +306,11 @@ Date Sentry: erori, jurnale și date de performanță de tip spans sau tranzacț
 
 Evidența tehnică de restaurare, dacă este utilizată | Înregistrările transmise către Upstash expiră la 8 zile de la operațiunea consemnată. Copiile transmise cu succes sunt șterse din baza de date la prima curățare periodică după împlinirea celor 8 zile. Înregistrările netransmise sunt păstrate numai cât este necesar pentru soluționarea erorii de transmitere și verificarea măsurii de restaurare, după care sunt șterse.
 
-Copii de siguranță ale bazei de date | Cel mult 5 zile de la data și ora creării fiecărei copii de rezervă. Păstrăm copiile criptate, cu acces restricționat, pentru recuperarea datelor în caz de incident. Datele șterse din baza activă pot rămâne în copiile anterioare până la expirarea acestora. La restaurare, aplicăm ștergerile, retragerile și restricțiile intervenite între timp înainte de a redeschide aplicația.
+Copii de rezervă criptate realizate de Kluppi | Cel mult 5 zile de la data și ora creării fiecărei copii.
 
 Jurnalul acțiunilor administrative privind un Membru | E-mailul este eliminat din înregistrarea închiderii la 180 de zile; celelalte înregistrări sunt șterse odată cu contul, la 3 ani după închidere. Pentru înregistrările autentificărilor administrative în conturile Membrilor se aplică termenul din rândul dedicat evidenței accesului administrativ, inclusiv atunci când aceste înregistrări apar și în jurnalul acțiunilor administrative.
 
-Înregistrările autentificărilor administrative în conturile Membrilor și ale acțiunilor semnificative efectuate în cadrul acestor sesiuni | Cel mult 25 de zile de la data și ora fiecărui eveniment în baza de date activă și cel mult 30 de zile de la acel moment, inclusiv în copiile de rezervă criptate. Înregistrările aferente se șterg mai devreme din baza de date activă dacă, în urma unei opoziții admise, ștergem jurnalul de activitate al Membrului.
+Înregistrările autentificărilor administrative în conturile Membrilor și ale acțiunilor semnificative efectuate în cadrul acestor sesiuni | În baza de date activă, cel mult 25 de zile de la data și ora fiecărui eveniment. În copiile de rezervă criptate realizate de Kluppi, cel mult 30 de zile de la data și ora evenimentului. Înregistrările aferente se șterg mai devreme din baza de date activă dacă, în urma unei opoziții admise, ștergem jurnalul de activitate al Membrului.
 
 Înregistrarea minimă de audit pentru acțiuni administrative care nu privesc un Membru | 3 ani de la acțiune; fără extinderea acestui termen la orice jurnal tehnic
 
